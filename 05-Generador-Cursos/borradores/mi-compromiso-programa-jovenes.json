@@ -2,10 +2,10 @@
   "courseId": "mi-compromiso-programa-jovenes",
   "title": "Mi Compromiso con el Programa de Jóvenes",
   "subtitle": "Tu compromiso con el Programa de Jóvenes — cierre del Nivel 1",
-  "description": "El cierre del Nivel 1 de la Línea Programa de Jóvenes. En ~33 minutos vas a convertir los Cursos 1 a 6 en un compromiso firmable con el Programa de Jóvenes: revisas tu brújula, defines tu rol, rama y áreas prioritarias, planeas tu próxima reunión y tu proyecto del trimestre, trazas tu ruta de formación y firmas tu promesa personal. No hay contenido nuevo: integras lo que ya tienes en algo accionable.",
-  "contentVersion": "2026-11-22",
+  "description": "El cierre del Nivel 1 de la Línea Programa de Jóvenes. En ~30 minutos vas a convertir los Cursos 1 a 6 en un compromiso firmable con el Programa de Jóvenes: revisas tu brújula, defines tu rol, rama y áreas prioritarias, planeas tu próxima reunión y tu proyecto del trimestre, trazas tu ruta de formación y firmas tu promesa personal. No hay contenido nuevo: integras lo que ya tienes en algo accionable.",
+  "contentVersion": "2026-12-06",
   "icon": "🗺️",
-  "duration": "33 minutos",
+  "duration": "30 minutos",
   "level": 1,
   "levelName": "Fundamentación",
   "order": 7,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~33 minutos.</strong> Al final vas a tener tus áreas de crecimiento del trimestre en un PDF, tu próxima reunión y tu proyecto escritos en tus reflexiones, y tu promesa personal en el recuadro de tu certificado: compromisos chicos y concretos para el próximo trimestre. Y un par dirigente con quien compartirlos."
+          "text": "⏱️ <strong>~30 minutos.</strong> Al final vas a tener tus áreas de crecimiento del trimestre en un PDF, tu próxima reunión y tu proyecto escritos en tus reflexiones, y tu promesa personal en el recuadro de tu certificado: compromisos chicos y concretos para el próximo trimestre. Y un par dirigente con quien compartirlos."
         },
         {
           "type": "paragraph",
@@ -68,7 +68,7 @@
         },
         {
           "type": "info-box",
-          "text": "🧭 <strong>Tu brújula del Nivel 1.</strong> Recupera lo que escribiste al cerrar cada curso: el compromiso de la primera semana (Curso 1, L6), tu compromiso pedagógico (Curso 2, L6), tu frase de «antes pensaba / ahora entiendo» sobre qué es educar (Curso 3, L6), tu frase de definición (Curso 4, L6), tu ajuste de reunión (Curso 5, L8) y tu mapa del Modelo (Curso 6, L7). Tenlo todo a la vista mientras construyes tu plan. Unos están en la reflexión de la última lección y otros en el recuadro «Compromiso Personal», junto al certificado de ese curso. Ojo: el recuadro solo está en el navegador donde lo escribiste. Si ya no lo tienes, no pasa nada: reconstrúyelo en dos líneas de memoria. Lo que recuerdas sin mirar es justo lo que te quedó."
+          "text": "🧭 <strong>Tu brújula del Nivel 1.</strong> Busca lo que escribiste al cerrar cada curso: el compromiso de la primera semana (Curso 1, L6), tu compromiso pedagógico (Curso 2, L6), tu frase de «antes pensaba / ahora entiendo» sobre qué es educar (Curso 3, L6), tu frase de definición (Curso 4, L6), tu ajuste de reunión (Curso 5, L8) y tu mapa del Modelo (Curso 6, L7). Tenlo todo a la vista mientras construyes tu plan. Unos están en la reflexión de la última lección y otros en el recuadro «Compromiso Personal», junto al certificado de ese curso. Ojo: las dos cosas se quedan solo en tu navegador, el de donde las escribiste; la plataforma no te las devuelve en otro dispositivo ni por correo. Si ya no las tienes, no pasa nada: reconstruye cada una en dos líneas de memoria. Lo que recuerdas sin mirar es justo lo que te quedó."
         },
         {
           "type": "heading",
@@ -104,7 +104,7 @@
               "Lo reconstruye en dos líneas, dictado por su par dirigente, que lo guardó."
             ],
             "correctIndex": 1,
-            "evidencia": "Si ya no lo tienes, no pasa nada: reconstrúyelo en dos líneas de memoria. Lo que recuerdas sin mirar es justo lo que te quedó."
+            "evidencia": "Si ya no las tienes, no pasa nada: reconstruye cada una en dos líneas de memoria. Lo que recuerdas sin mirar es justo lo que te quedó."
           },
           {
             "text": "Una dirigente arma su brújula del Nivel 1 y quiere tener a la vista su mapa del Modelo. Según la lección, ¿dónde lo busca?",

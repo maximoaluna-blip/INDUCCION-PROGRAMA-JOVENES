@@ -2,10 +2,10 @@
   "courseId": "rama-familia-cachorros",
   "title": "Rama Cachorros (Familia)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
-  "description": "El curso de rama para quienes acompañan la primera infancia. En ~52 minutos vas a acompañar a Salomé, que llega al Cubil a los 5 años, y a entender por qué a esa edad el juego no es el envoltorio del Método Scout: es el Método funcionando a plena potencia.",
-  "contentVersion": "2026-11-22",
+  "description": "El curso de rama para quienes acompañan la primera infancia. En ~60 minutos vas a acompañar a Salomé, que llega al Cubil a los 5 años, y a entender por qué a esa edad el juego no es el envoltorio del Método Scout: es el Método funcionando a plena potencia.",
+  "contentVersion": "2026-12-06",
   "icon": "🐻",
-  "duration": "52 minutos",
+  "duration": "60 minutos",
   "level": 2,
   "levelName": "Profundización por rama y práctica pedagógica",
   "order": 9,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~52 minutos.</strong> Al final vas a poder decir la Promesa y la Ley del Cachorro, organizar tu unidad en Camadas, saber cómo se arma y qué significa un Círculo de Familia, usar el lenguaje de la Selva como método, y planear una actividad que cumpla las reglas de entorno seguro propias de la rama."
+          "text": "⏱️ <strong>~60 minutos.</strong> Al final vas a poder decir la Promesa y la Ley del Cachorro, organizar tu unidad en Camadas, saber cómo se arma y qué significa un Círculo de Familia, usar el lenguaje de la Selva como método, y planear una actividad que cumpla las reglas de entorno seguro propias de la rama."
         },
         {
           "type": "paragraph",
@@ -747,7 +747,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Salomé ya recibió su pelaje y lleva meses en el Cubil. Un sábado, sin que nadie se lo pida, consuela a un compañero que perdió en el juego y le presta su turno. Su Viejo Lobo lo reconoce: eso es la Dimensión Socio-Afectiva en el nivel <strong>Expresa</strong>. Esta lección va de qué se hace con lo que uno ve."
+          "text": "Salomé ya recibió su pelaje y lleva meses en el Cubil. Ya no se esconde cuando pierde: desde hace varias semanas, cuando algo le molesta en el juego, lo dice con palabras y busca arreglarlo con ayuda de su Viejo Lobo. Él lo reconoce: eso es la Dimensión Socio-Afectiva en el nivel <strong>Expresa</strong>. Esta lección va de qué se hace con lo que uno ve."
         },
         {
           "type": "heading",
@@ -823,7 +823,7 @@
         "nextLabel": "Continuar al Cubil seguro 🛡️",
         "questions": [
           {
-            "text": "Un sábado, Salomé consuela sin que se lo pidan a un compañero que perdió y le presta su turno. Su Viejo Lobo piensa en la Dentellada de Felicidad. ¿Cuándo y cómo se la entrega?",
+            "text": "Desde hace semanas, cuando algo le molesta en el juego, Salomé lo dice con palabras y busca arreglarlo con ayuda. Su Viejo Lobo piensa en la Dentellada de Felicidad. ¿Cuándo y cómo se la entrega?",
             "options": [
               "Cuando demuestra el nivel Comparte en esa dimensión, y sola, sin juntarla con otras, para resaltar su logro.",
               "Cuando demuestra el nivel Comparte en esa dimensión, y junto con las demás, en una sola ceremonia solemne.",

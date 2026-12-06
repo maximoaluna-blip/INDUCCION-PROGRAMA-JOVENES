@@ -5,7 +5,7 @@
   "description": "El curso de rama para quienes acompañan la adolescencia temprana. Vas a acompañar a Andrés, que acaba de dar el Gran Salto desde la Manada, y a entender el cambio que hace difícil esta rama: en la Tropa los Scouts deciden solos.",
   "contentVersion": "2026-11-22",
   "icon": "⚜️",
-  "duration": "48 minutos",
+  "duration": "60 minutos",
   "level": 2,
   "levelName": "Profundización por rama y práctica pedagógica",
   "order": 10,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~48 minutos.</strong> Al final vas a poder reconocer la Promesa y los diez artículos completos de la Ley, formar patrullas que se sostengan solas, plantearles a los Guías cómo construir los símbolos de su patrulla, reconocer las señales de silbato y explicarle a una familia para qué sirven la formación y los silbatos, ubicar a un Scout en sus Rutas y niveles de progresión, y preparar el paso a la Comunidad de un Scout de catorce y medio."
+          "text": "⏱️ <strong>~60 minutos.</strong> Al final vas a poder reconocer la Promesa y los diez artículos completos de la Ley, formar patrullas que se sostengan solas, plantearles a los Guías cómo construir los símbolos de su patrulla, reconocer las señales de silbato y explicarle a una familia para qué sirven la formación y los silbatos, ubicar a un Scout en sus Rutas y niveles de progresión, y preparar el paso a la Comunidad de un Scout de catorce y medio."
         },
         {
           "type": "paragraph",

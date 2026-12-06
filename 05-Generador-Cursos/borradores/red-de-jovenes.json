@@ -3,9 +3,9 @@
   "title": "Red de Jóvenes: coordinar y comunicar",
   "subtitle": "Lo que los Rovers hacen juntos, y quién lo sostiene",
   "description": "El último del Nivel 3. Para los Rovers que coordinan, comunican o asesoran un eje en la Red de Jóvenes —en su región o en la nación—, para quienes se postulan y para los comisionados Rover que los acompañan. Qué es la Red, cuánto dura cada cargo, cómo se prepara una Asamblea Rover, cómo se coordina sin hacerlo todo, cómo se comunica y cómo se deja la Red lista para el relevo.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-06",
   "icon": "🕸️",
-  "duration": "43 minutos",
+  "duration": "50 minutos",
   "level": 3,
   "levelName": "Especialización por cargo",
   "order": 20,
@@ -81,7 +81,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~43 minutos de lectura y quizzes</strong> — y unos 20 más si escribes las reflexiones, que es donde de verdad se aprende. Cada lección cierra con tres preguntas y hay que acertar las tres para seguir; puedes reintentarlo las veces que quieras, y no cuenta para nada. Tu avance se guarda, así que no hace falta hacerlo de una sentada."
+          "text": "⏱️ <strong>~50 minutos de lectura y quizzes</strong> — y unos 20 más si escribes las reflexiones, que es donde de verdad se aprende. Cada lección cierra con tres preguntas y hay que acertar las tres para seguir; puedes reintentarlo las veces que quieras, y no cuenta para nada. Tu avance se guarda, así que no hace falta hacerlo de una sentada."
         },
         {
           "type": "course-objectives",
@@ -633,7 +633,7 @@
         },
         {
           "type": "info-box",
-          "text": "📅 <strong>La fecha.</strong> El reglamento de la Red dice <em>«durante los tres (3) primeros meses»</em> del año; el de Asambleas, a más tardar el 28 de febrero. Antes de convocar, pregunta a la Comisión Nacional Rover cuál se aplica."
+          "text": "📅 <strong>La fecha: a más tardar el 28 de febrero.</strong> El reglamento de la Red dice <em>«durante los tres (3) primeros meses»</em> del año; el de Asambleas fija el 28 de febrero y, si dos normas no coinciden, manda él después del Estatuto (Art. 8.4). Esa fecha, además, cumple con los dos."
         },
         {
           "type": "heading",
@@ -726,7 +726,7 @@
         },
         {
           "type": "info-box",
-          "text": "🌿 <strong>Y si eres el comisionado Rover que acompaña.</strong> El mejor momento para ayudar al relevo es la mitad del periodo, no el final: pregúntale a quien coordina quién podría reemplazarlo y qué necesitaría aprender."
+          "text": "🌿 <strong>Y si eres el comisionado Rover que acompaña.</strong> El relevo se prepara desde el primer día; tu momento para empujarlo es, a más tardar, la mitad del periodo, no el final: pregúntale a quien coordina quién podría reemplazarlo y qué necesitaría aprender."
         },
         {
           "type": "mission-box",

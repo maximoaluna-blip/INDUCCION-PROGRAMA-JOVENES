@@ -2,10 +2,10 @@
   "courseId": "rama-manada-lobatos",
   "title": "Rama Lobatos (Manada)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
-  "description": "El primer curso de rama del Nivel 2 de la Línea Programa de Jóvenes. En ~38 minutos vas a acompañar a Andrés, un lobato de 7 años, desde su llegada a la Manada hasta su Gran Salto hacia la Tropa: el marco simbólico de La Fantasía y su fondo motivador, El Libro de las Tierras Vírgenes, las seisenas sin jefes fijos, las seis Sendas de la progresión y tu rol como Viejo Lobo — facilitador, no jefe.",
-  "contentVersion": "2026-11-22",
+  "description": "El primer curso de rama del Nivel 2 de la Línea Programa de Jóvenes. En ~45 minutos vas a acompañar a Andrés, un lobato de 7 años, desde su llegada a la Manada hasta su Gran Salto hacia la Tropa: el marco simbólico de La Fantasía y su fondo motivador, El Libro de las Tierras Vírgenes, las seisenas sin jefes fijos, las seis Sendas de la progresión y tu rol como Viejo Lobo — facilitador, no jefe.",
+  "contentVersion": "2026-12-06",
   "icon": "🐺",
-  "duration": "38 minutos",
+  "duration": "45 minutos",
   "level": 2,
   "levelName": "Profundización por rama y práctica pedagógica",
   "order": 8,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~38 minutos.</strong> Al final vas a poder hablar el idioma de la Selva, organizar tu Manada en seisenas sin jerarquías fijas, acompañar la progresión de un lobato por sus seis Sendas, y entender qué significa ser Viejo Lobo: facilitador, no jefe."
+          "text": "⏱️ <strong>~45 minutos.</strong> Al final vas a poder hablar el idioma de la Selva, organizar tu Manada en seisenas sin jerarquías fijas, acompañar la progresión de un lobato por sus seis Sendas, y entender qué significa ser Viejo Lobo: facilitador, no jefe."
         },
         {
           "type": "paragraph",
@@ -278,7 +278,7 @@
             "evidencia": "la Promesa no es un examen que el lobato pasa una vez. Es un compromiso de intentarlo cada día"
           },
           {
-            "text": "Quieres que la Manada viva jugando, sin discursos, que un lobato pasa a una nueva etapa. Según la lección, ¿qué elemento de la Selva pones en el centro del juego?",
+            "text": "Quieres que la Manada viva jugando, sin discursos, que un lobato pasa a una nueva etapa. Según la lección, ¿con qué elemento de la Selva lo juegas?",
             "options": [
               "Con la Flor Roja, que en la Manada representa el crecimiento y el paso a nuevas etapas.",
               "Con el Cubil, que en la Manada representa el crecimiento y el paso a nuevas etapas.",
@@ -722,7 +722,7 @@
           {
             "text": "En un Grupo, los lobatos que cumplen 11 años pasan a la Tropa en la primera reunión del año, con solo un cambio de pañoleta y un aviso a sus familias. Según la lección, ¿qué ceremonia falta?",
             "options": [
-              "Falta la Ceremonia de Paso, que marca el paso del lobato a la siguiente rama con gratitud e ilusión.",
+              "Falta la Ceremonia de Progresión, que marca el paso del lobato a la siguiente rama con gratitud e ilusión.",
               "Falta el Gran Salto, que marca el paso del lobato a la siguiente rama con gratitud e ilusión.",
               "Falta la Investidura, que marca el paso del lobato a la siguiente rama con gratitud e ilusión."
             ],
@@ -769,7 +769,7 @@
           "ordered": false,
           "items": [
             "🛠️ <strong>Curso 13</strong> — Seguimiento de la Progresión Personal: las técnicas para observar y registrar el avance por las Sendas. <em>(Ya está disponible.)</em>",
-            "📋 <strong>Curso 14</strong> — Planeación de Reuniones y Oportunidades de Aprendizaje: cómo diseñar la próxima reunión con DURASLID y los 8 elementos. <em>(Ya está disponible.)</em>",
+            "📋 <strong>Curso 14</strong> — Planeación de Reuniones y Oportunidades de Aprendizaje: cómo diseñar la próxima reunión con la Hoja de Ruta, la Ficha de Oportunidad de Aprendizaje y el filtro DURASLID. <em>(Ya está disponible.)</em>",
             "🎯 <strong>Curso 15</strong> — Ciclo de Programa con ABP: cómo la Manada decide y ejecuta sus propios proyectos. <em>(Ya está disponible.)</em>",
             "🐻⚜️🧗🏔️ <strong>Cursos 9, 10, 11 y 12</strong> — las guías de las otras 4 ramas: Familia (9), Tropa (10), Comunidad (11) y Clan (12), si acompañas o vas a acompañar más de una. <em>(Las cuatro ya están publicadas.)</em>"
           ]

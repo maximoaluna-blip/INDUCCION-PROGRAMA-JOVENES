@@ -5,7 +5,7 @@
   "description": "El último curso de rama, y el único cuyos protagonistas son mayores de edad. Vas a acompañar a Sebastián desde el día que llega al Clan hasta su Partida Rover, y a entender el cambio que define esta rama: aquí tu trabajo es volverte innecesario.",
   "contentVersion": "2026-11-22",
   "icon": "🏔️",
-  "duration": "71 minutos",
+  "duration": "80 minutos",
   "level": 2,
   "levelName": "Profundización por rama y práctica pedagógica",
   "order": 12,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~69 minutos de lectura y quizzes</strong> — y unos 20 a 30 más si escribes las reflexiones, que es donde de verdad se aprende. Es el más largo de la plataforma, y no hace falta hacerlo de una sentada: cada lección cierra sola y tu avance se guarda."
+          "text": "⏱️ <strong>~80 minutos de lectura y quizzes</strong> — y unos 20 a 30 más si escribes las reflexiones, que es donde de verdad se aprende. Es el más largo de la plataforma, y no hace falta hacerlo de una sentada: cada lección cierra sola y tu avance se guarda."
         },
         {
           "type": "course-objectives",

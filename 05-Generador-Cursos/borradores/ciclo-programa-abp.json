@@ -3,9 +3,9 @@
   "title": "Ciclo de Programa con ABP",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El último del Nivel 2, y el tercero de los cursos operativos. De dónde salen las reuniones que ya sabes planear: de un proyecto que tu unidad eligió y sostiene durante meses. Y por qué tu Guía de rama cuenta cuatro momentos donde el Modelo cuenta cinco.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-06",
   "icon": "🎯",
-  "duration": "53 minutos",
+  "duration": "55 minutos",
   "level": 2,
   "levelName": "Profundización por rama y práctica pedagógica",
   "order": 15,
@@ -78,7 +78,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~53 minutos de lectura y quizzes</strong> — y unos 20 más si escribes las reflexiones, que es donde de verdad se aprende. Cada lección cierra con tres preguntas y hay que acertar las tres para seguir; puedes reintentarlo las veces que quieras, y no cuenta para nada. Tu avance se guarda, así que no hace falta hacerlo de una sentada."
+          "text": "⏱️ <strong>~55 minutos de lectura y quizzes</strong> — y unos 20 más si escribes las reflexiones, que es donde de verdad se aprende. Cada lección cierra con tres preguntas y hay que acertar las tres para seguir; puedes reintentarlo las veces que quieras, y no cuenta para nada. Tu avance se guarda, así que no hace falta hacerlo de una sentada."
         },
         {
           "type": "course-objectives",
@@ -359,7 +359,7 @@
         },
         {
           "type": "info-box",
-          "text": "🌿 <strong>Y en tu rama.</strong> <strong>Familia:</strong> los criterios de éxito caben en dos frases y se dicen en voz alta, no se escriben. <strong>Manada:</strong> la seisena asume un rol del proyecto, y el adulto sostiene el calendario. <strong>Tropa:</strong> cada patrulla se lleva una parte con su propio responsable; el guía responde por ella. <strong>Comunidad:</strong> los equipos negocian entre ellos el reparto y lo llevan al Congreso. <strong>Clan:</strong> el plan lo escriben los rovers y tú apareces donde haga falta una firma o una puerta que solo un adulto puede abrir. Y al pasarlo por el filtro, fíjate: tu Guía, al desplegar la sigla, pone «Lúdicas» antes que «Seguras», y una vez la escribe <strong>DURALSID</strong>. Son los mismos ocho."
+          "text": "🌿 <strong>Y en tu rama.</strong> <strong>Familia:</strong> los criterios de éxito caben en dos frases y se dicen en voz alta, no se escriben. <strong>Manada:</strong> la seisena asume un rol del proyecto, y el adulto sostiene el calendario. <strong>Tropa:</strong> cada patrulla se lleva una parte con su propio responsable; el guía responde por ella. <strong>Comunidad:</strong> los equipos negocian entre ellos el reparto y lo llevan al Congreso. <strong>Clan:</strong> el plan lo escriben los rovers; tú estás siempre, cada vez más discreto, y pones la firma o abres la puerta que solo un adulto puede abrir. Y al pasarlo por el filtro, fíjate: tu Guía, al desplegar la sigla, pone «Lúdicas» antes que «Seguras», y una vez la escribe <strong>DURALSID</strong>. Son los mismos ocho."
         }
       ],
       "reflection": {

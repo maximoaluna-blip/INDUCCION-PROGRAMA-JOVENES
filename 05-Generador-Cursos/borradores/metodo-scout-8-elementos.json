@@ -2,10 +2,10 @@
   "courseId": "metodo-scout-8-elementos",
   "title": "El Método Scout y sus 8 elementos",
   "subtitle": "El \"cómo\" del Movimiento — un sistema, no una lista",
-  "description": "El curso más largo y más importante del Nivel 1. En ~43 minutos vas a entender el Método Scout como un sistema de autoeducación progresiva basado en 8 elementos interdependientes — no una lista de técnicas que se eligen a gusto. Vas a recorrer los 8 elementos en 4 parejas, ver las 4 dinámicas que hacen visible el Método en tu unidad y salir con un plan concreto para integrar el Método en tu próxima reunión.",
+  "description": "El curso más largo y más importante del Nivel 1. En ~45 minutos vas a entender el Método Scout como un sistema de autoeducación progresiva basado en 8 elementos interdependientes — no una lista de técnicas que se eligen a gusto. Vas a recorrer los 8 elementos en 4 parejas, ver las 4 dinámicas que hacen visible el Método en tu unidad y salir con un plan concreto para integrar el Método en tu próxima reunión.",
   "contentVersion": "2026-11-22",
   "icon": "🧭",
-  "duration": "43 minutos",
+  "duration": "45 minutos",
   "level": 1,
   "levelName": "Fundamentación",
   "order": 5,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~43 minutos.</strong> Al final vas a poder mirar varias reuniones de una unidad y decir, con precisión, qué elementos del Método están vivos y cuáles llevan semanas faltando."
+          "text": "⏱️ <strong>~45 minutos.</strong> Al final vas a poder mirar varias reuniones de una unidad y decir, con precisión, qué elementos del Método están vivos y cuáles llevan semanas faltando."
         },
         {
           "type": "paragraph",

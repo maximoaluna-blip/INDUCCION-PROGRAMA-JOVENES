@@ -2,10 +2,10 @@
   "courseId": "como-se-educa-hoy",
   "title": "Cómo se Educa Hoy",
   "subtitle": "Conceptos clave de la educación — la base de todo lo que sigue",
-  "description": "El Curso 3 de la Línea Programa de Jóvenes, y un paréntesis necesario antes de entrar de lleno a lo scout. En ~33 minutos vas a entender qué es educar, los cuatro pilares de la educación (UNESCO), cómo aprenden de verdad las personas, dónde se aprende (educación formal, no formal e informal) y por qué el aprender haciendo funciona. No es teoría por la teoría: es la base que hace que el Método Scout, las ramas y el Modelo —que vienen después— se entiendan como la aplicación de estas ideas.",
+  "description": "El Curso 3 de la Línea Programa de Jóvenes, y un paréntesis necesario antes de entrar de lleno a lo scout. En ~30 minutos vas a entender qué es educar, los cuatro pilares de la educación (UNESCO), cómo aprenden de verdad las personas, dónde se aprende (educación formal, no formal e informal) y por qué el aprender haciendo funciona. No es teoría por la teoría: es la base que hace que el Método Scout, las ramas y el Modelo —que vienen después— se entiendan como la aplicación de estas ideas.",
   "contentVersion": "2026-11-22",
   "icon": "🎓",
-  "duration": "33 minutos",
+  "duration": "30 minutos",
   "level": 1,
   "levelName": "Fundamentación",
   "order": 3,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~33 minutos.</strong> Al final vas a tener un lenguaje claro sobre <strong>cómo se educa</strong> — y vas a ver por qué todo lo scout que viene después no es más que la aplicación de estas ideas."
+          "text": "⏱️ <strong>~30 minutos.</strong> Al final vas a tener un lenguaje claro sobre <strong>cómo se educa</strong> — y vas a ver por qué todo lo scout que viene después no es más que la aplicación de estas ideas."
         },
         {
           "type": "paragraph",

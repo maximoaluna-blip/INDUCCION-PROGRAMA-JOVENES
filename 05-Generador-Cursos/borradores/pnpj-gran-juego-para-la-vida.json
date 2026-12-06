@@ -2,10 +2,10 @@
   "courseId": "pnpj-gran-juego-para-la-vida",
   "title": "La PNPJ y \"El Gran Juego para la Vida\"",
   "subtitle": "El Programa de Jóvenes aterrizado a Colombia",
-  "description": "El Curso 6 de la Línea Programa de Jóvenes. En ~38 minutos vas a aterrizar todo lo aprendido al contexto colombiano: la Política Nacional de Programa de Jóvenes (Acuerdo C.S.N. 617 de 2024) y su Modelo de Aplicación \"El Gran Juego para la Vida\" (DNPJ 2026). Vas a recorrer las 5 ramas, las 6 áreas de crecimiento, las 3 etapas × 3 momentos y las herramientas operativas, y a construir tu mapa personal del Modelo.",
+  "description": "El Curso 6 de la Línea Programa de Jóvenes. En ~40 minutos vas a aterrizar todo lo aprendido al contexto colombiano: la Política Nacional de Programa de Jóvenes (Acuerdo C.S.N. 617 de 2024) y su Modelo de Aplicación \"El Gran Juego para la Vida\" (DNPJ 2026). Vas a recorrer las 5 ramas, las 6 áreas de crecimiento, las 3 etapas × 3 momentos y las herramientas operativas, y a construir tu mapa personal del Modelo.",
   "contentVersion": "2026-11-22",
   "icon": "📜",
-  "duration": "38 minutos",
+  "duration": "40 minutos",
   "level": 1,
   "levelName": "Fundamentación",
   "order": 6,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~38 minutos.</strong> Al final vas a saber en qué parte del Modelo buscar cada cosa: ramas, áreas, etapas y herramientas."
+          "text": "⏱️ <strong>~40 minutos.</strong> Al final vas a saber en qué parte del Modelo buscar cada cosa: ramas, áreas, etapas y herramientas."
         },
         {
           "type": "paragraph",

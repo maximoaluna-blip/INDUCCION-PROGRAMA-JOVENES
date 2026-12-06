@@ -2,10 +2,10 @@
   "courseId": "bienvenida-programa-jovenes",
   "title": "Bienvenida al Programa de Jóvenes",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
-  "description": "El primer paso en la Línea Programa de Jóvenes. En ~27 minutos vas a entender qué es realmente el Programa de Jóvenes (y qué no), desarmar los mitos del dirigente nuevo, ubicar las 5 ramas y la documentación marco, y dar tu primer compromiso concreto. Sin tecnicismos, con ejemplos del día a día de una unidad.",
+  "description": "El primer paso en la Línea Programa de Jóvenes. En ~35 minutos vas a entender qué es realmente el Programa de Jóvenes (y qué no), desarmar los mitos del dirigente nuevo, ubicar las 5 ramas y la documentación marco, y dar tu primer compromiso concreto. Sin tecnicismos, con ejemplos del día a día de una unidad.",
   "contentVersion": "2026-11-22",
   "icon": "🎒",
-  "duration": "27 minutos",
+  "duration": "35 minutos",
   "level": 1,
   "levelName": "Fundamentación",
   "order": 1,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~27 minutos.</strong> Al final vas a tener claro qué es el Programa de Jóvenes, por qué te aplica a ti <strong>incluso si nunca fuiste scout</strong>, y cuál es tu primer compromiso. Cada lección cierra con un mini-quiz de tres preguntas: para seguir hay que acertar las tres, y puedes intentarlo las veces que quieras."
+          "text": "⏱️ <strong>~35 minutos.</strong> Al final vas a tener claro qué es el Programa de Jóvenes, por qué te aplica a ti <strong>incluso si nunca fuiste scout</strong>, y cuál es tu primer compromiso. Cada lección cierra con un mini-quiz de tres preguntas: para seguir hay que acertar las tres, y puedes intentarlo las veces que quieras."
         },
         {
           "type": "paragraph",

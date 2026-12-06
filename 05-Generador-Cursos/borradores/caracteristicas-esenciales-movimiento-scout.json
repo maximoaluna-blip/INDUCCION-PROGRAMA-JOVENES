@@ -5,7 +5,7 @@
   "description": "El Curso 4 de la Línea Programa de Jóvenes entrega la identidad doctrinal del Movimiento: su Propósito, sus 3 Principios y los 6 elementos que lo distinguen de cualquier otra propuesta para jóvenes. Al final vas a poder explicarle a alguien externo qué es el Movimiento Scout en menos de un minuto, sin recurrir a uniformes ni a campamentos.",
   "contentVersion": "2026-11-22",
   "icon": "🌟",
-  "duration": "33 minutos",
+  "duration": "35 minutos",
   "level": 1,
   "levelName": "Fundamentación",
   "order": 4,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~33 minutos.</strong> Al final vas a poder explicarle a alguien externo qué es el Movimiento Scout en menos de un minuto, sin recurrir a uniformes ni a campamentos."
+          "text": "⏱️ <strong>~35 minutos.</strong> Al final vas a poder explicarle a alguien externo qué es el Movimiento Scout en menos de un minuto, sin recurrir a uniformes ni a campamentos."
         },
         {
           "type": "paragraph",

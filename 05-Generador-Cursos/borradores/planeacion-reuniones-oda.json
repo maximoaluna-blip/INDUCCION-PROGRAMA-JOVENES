@@ -3,7 +3,7 @@
   "title": "Planeación de Reuniones y Oportunidades de Aprendizaje",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El segundo de los tres cursos operativos. Cómo se decide una reunión antes de que ocurra: el guion de lo que va a pasar, la ficha de para qué, el filtro que deja entrar unas ideas y no otras, y el riesgo escrito antes de que alguien se lastime. La herramienta oficial es el soporte; el tema es la decisión.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-06",
   "icon": "📋",
   "duration": "65 minutos",
   "level": 2,
@@ -136,7 +136,7 @@
           "items": [
             "En el <strong>Curso 5</strong>, al ver los 8 elementos del Método, te dijimos: <em>«En el Curso 14 vas a aprender a planear reuniones aplicando DURASLID con la herramienta oficial Excel DNPJ. Hoy solo guarda el filtro.»</em> Guárdalo ya no: sácalo, que se usa en la Lección 3.",
             "En el <strong>Curso 6</strong> conociste el ciclo <strong>Vivir → Mirar → Comprender → Proyectar</strong> y te dijimos que volverías a verlo <em>«en el Curso 14, al planear»</em>. Vuelve en la Lección 7, en el cierre: ahí el Modelo te pide apoyarte en él, con los nombres de Kolb.",
-            "En el <strong>Curso 13</strong> aprendiste a escribir una <strong>conducta observable</strong> con sus tres piezas. Allá la escribías después de mirar; aquí la vas a escribir <strong>antes</strong>, que es lo que convierte una actividad en una oportunidad de aprendizaje."
+            "En el <strong>Curso 13</strong> aprendiste a escribir una <strong>conducta observable</strong> y a decidir antes de la reunión cuál ibas a mirar. Aquí esa decisión <strong>tiene una casilla</strong>: la declaras en la Ficha, y eso convierte la actividad en una oportunidad de aprendizaje."
           ]
         },
         {
@@ -472,7 +472,7 @@
             },
             {
               "title": "2. Conductas observables (foco)",
-              "description": "Los resultados concretos que esperas ver. Aquí vuelve el Curso 13, y vuelve al revés: allá escribías la conducta <em>después</em> de observar; aquí la declaras <strong>antes</strong>, para saber qué mirar.",
+              "description": "Los resultados concretos que esperas ver. Aquí vuelve el Curso 13: allá decidiste antes de la reunión qué conducta ibas a mirar; aquí esa decisión <strong>tiene una casilla</strong>, y la declaras <strong>antes</strong>, para saber qué mirar.",
               "color": "#e8f5e9",
               "borderColor": "#43a047"
             },

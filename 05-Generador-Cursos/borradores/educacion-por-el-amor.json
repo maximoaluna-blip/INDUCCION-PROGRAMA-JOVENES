@@ -2,10 +2,10 @@
   "courseId": "educacion-por-el-amor",
   "title": "La Educación por el Amor",
   "subtitle": "La apuesta de Baden-Powell en Ginebra, 1922",
-  "description": "El segundo curso de la Línea Programa de Jóvenes y la brújula ética del Programa. En ~33 minutos vas a distinguir la educación por el temor de la educación por el amor en escenas de tu unidad, relacionar los 4 objetivos de la instrucción con las 6 áreas de crecimiento y formular tu propio compromiso de práctica.",
+  "description": "El segundo curso de la Línea Programa de Jóvenes y la brújula ética del Programa. En ~30 minutos vas a distinguir la educación por el temor de la educación por el amor en escenas de tu unidad, relacionar los 4 objetivos de la instrucción con las 6 áreas de crecimiento y formular tu propio compromiso de práctica.",
   "contentVersion": "2026-11-22",
   "icon": "💗",
-  "duration": "33 minutos",
+  "duration": "30 minutos",
   "level": 1,
   "levelName": "Fundamentación",
   "order": 2,
@@ -20,7 +20,7 @@
       "sections": [
         {
           "type": "info-box",
-          "text": "⏱️ <strong>~33 minutos.</strong> Al final vas a saber qué dijo Baden-Powell en 1922 sobre cómo se educa, por qué fundó este Movimiento, y cómo eso se traduce en cómo conversas con un protagonista de programa el próximo sábado."
+          "text": "⏱️ <strong>~30 minutos.</strong> Al final vas a saber qué dijo Baden-Powell en 1922 sobre cómo se educa, por qué fundó este Movimiento, y cómo eso se traduce en cómo conversas con un protagonista de programa el próximo sábado."
         },
         {
           "type": "paragraph",

@@ -424,7 +424,7 @@ Parafrasea directamente a la Guía de Dirigente de Manada 2026: *"El Viejo Lobo 
 6. **`heading` (nivel 3)** — _"Lo que viene"_
 7. **`list`** — Anuncio de los próximos cursos disponibles del Nivel 2:
     - 🛠️ **Curso 13** — Seguimiento de la Progresión Personal: las técnicas para observar y registrar el avance por las Sendas. *(Ya está disponible.)*
-    - 📋 **Curso 14** — Planeación de Reuniones y Oportunidades de Aprendizaje: cómo diseñar la próxima reunión con DURASLID y los 8 elementos. *(Ya está disponible.)*
+    - 📋 **Curso 14** — Planeación de Reuniones y Oportunidades de Aprendizaje: cómo diseñar la próxima reunión con la Hoja de Ruta, la Ficha de Oportunidad de Aprendizaje y el filtro DURASLID. *(Ya está disponible.)*
     - 🎯 **Curso 15** — Ciclo de Programa con ABP: cómo la Manada decide y ejecuta sus propios proyectos. *(Ya está disponible.)*
     - 🐻⚜️🧗🏔️ **Cursos 9, 10, 11 y 12** — las guías de las otras 4 ramas: Familia (9), Tropa (10), Comunidad (11) y Clan (12), si acompañas o vas a acompañar más de una. *(Las cuatro ya están publicadas.)*
 8. **`info-box`** — Despedida: _"Tú no mandas en la Manada. Le ofreces el territorio, el símbolo, la confianza y unos límites claros — y el rumbo lo marcan ellos. Bienvenido, Viejo Lobo."_
@@ -485,7 +485,7 @@ _Excepción documentada (8 lecciones → 7+1 logros, igual que el Curso 04 del N
 ### 6.2 Hacia adelante (dentro del Nivel 2)
 
 - **L5 → Curso 13 (Seguimiento de la Progresión Personal):** anuncia explícitamente las técnicas de observación y registro de las Sendas.
-- **L4 → Curso 14 (Planeación de Reuniones y OdA):** anuncia el diseño de reuniones con DURASLID y los 8 elementos.
+- **L4 → Curso 14 (Planeación de Reuniones y OdA):** anuncia el diseño de reuniones con la Hoja de Ruta, la Ficha de Oportunidad de Aprendizaje y el filtro DURASLID.
 - **L8 → Curso 15 (Ciclo de Programa con ABP):** el Consejo de Roca y la participación real de los lobatos anticipan cómo la Manada decide su propio ciclo de programa.
 - **L8 → Cursos 9, 10, 11 y 12:** anuncia las guías de las otras 4 ramas para dirigentes que acompañan más de una.
 - **Curso 25 (A Salvo del Peligro):** cuando se construya, debe referenciar el ciclo de programa y las ceremonias de este curso como contexto de aplicación (transporte, pernoctas, protocolo de actividades en la Manada).
