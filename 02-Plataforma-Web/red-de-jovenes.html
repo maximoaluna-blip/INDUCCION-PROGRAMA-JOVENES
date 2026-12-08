@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Red de Jóvenes: coordinar y comunicar - Plataforma de Formación de Adultos ASC</title>
+    <title>Red de Jóvenes: coordinar y comunicar - Plataforma de Formación ASC</title>
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
     <link rel="icon" type="image/png" href="../assets/logo-asc.png">
     <link rel="stylesheet" href="../assets/dark-theme.css">
@@ -960,7 +960,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                     </div>
                     <div class="form-group">
                         <label for="age">Edad <span class="opcional-label">(opcional)</span></label>
-                        <input type="number" id="age" name="age" min="0" placeholder="Ej: 35">
+                        <input type="number" id="age" name="age" min="0" placeholder="Tu edad en años">
                     </div>
                     <div class="form-group">
                         <label for="group">Grupo Scout</label>
@@ -1140,7 +1140,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Si eres Rover: ¿qué cargo de la Red te interesaría, en qué nivel, y cumples hoy su perfil de edad y experiencia? Escribe qué te falta y cuándo podrías postularte. Si eres adulto: escribe cómo se enteran los Rovers de tu región de que estos cargos existen, y qué harías este año para que se enteren con tiempo.</p>
-                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(2, this.value)"></textarea>
+                    <textarea id="reflection-2" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(2, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 2</h3>
@@ -1242,7 +1242,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Piensa en la última Asamblea Regional Rover de tu región —o imagina la próxima—. ¿Cuántos Grupos con Rovers tiene tu región, y cuántos votaron? Escribe qué harías para que la próxima convocatoria llegue a los Clanes que nunca van, y con cuánta anticipación, y quién avala el acta y a quién se envía.</p>
-                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(3, this.value)"></textarea>
+                    <textarea id="reflection-3" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(3, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 3</h3>
@@ -1331,7 +1331,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Si coordinas o vas a coordinar: haz la lista de los proyectos Rovers de tu región que conoces. ¿En cuántos estás haciendo tú el trabajo? Escribe qué dos proyectos podrías poner en contacto entre sí, y con quién (por su cargo o su eje) podrías enlazarlos.</p>
-                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(4, this.value)"></textarea>
+                    <textarea id="reflection-4" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(4, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 4</h3>
@@ -1414,7 +1414,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Mira las últimas diez publicaciones del canal de tu Red —o del Clan, si aún no hay Red—. ¿Cuántas le sirvieron a un Rover para enterarse de algo que necesitaba, o a un proyecto para conseguir apoyo? Escribe qué publicarías el próximo mes, y para quién.</p>
-                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(5, this.value)"></textarea>
+                    <textarea id="reflection-5" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(5, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 5</h3>
@@ -1509,7 +1509,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Toma tres proyectos Rovers que conozcas —de tu Clan o de tu región— y ubica cada uno en un eje. ¿A qué asesor le pedirías ayuda para cada uno? Si en tu región no hay asesor de algún eje, escribe qué perfil buscarías para la próxima asamblea.</p>
-                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(6, this.value)"></textarea>
+                    <textarea id="reflection-6" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(6, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 6</h3>
@@ -1601,7 +1601,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Escribe, en palabras, el mapa de relaciones de tu cargo en la Red —o del cargo al que aspiras—: a qué comisión respondes, con qué otras instancias hablas, a quién eliges y a quién evalúas. ¿Qué relación está hoy débil? Escribe una acción para fortalecerla. Si eres comisionado Rover: escribe el mismo mapa visto desde tu comisión: a quién de la Red escuchas y cuándo. Por cargos, no por nombres.</p>
-                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(7, this.value)"></textarea>
+                    <textarea id="reflection-7" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(7, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 7</h3>
@@ -1683,7 +1683,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>Escribe qué dejarías por escrito para quien te reemplace en la Red, en tres partes: lo que funciona, lo que no lograste y lo que harías distinto. Si eres comisionado Rover: escribe qué le preguntarías a mitad de periodo a quien coordina la Red para preparar su relevo. Sin nombres de personas: por Clan, proyecto o cargo.</p>
-                    <textarea id="reflection-8" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(8, this.value)"></textarea>
+                    <textarea id="reflection-8" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(8, this.value)"></textarea>
                 </div>
                 <div class="quiz-container">
                     <h3>🧪 Mini-quiz Lección 8</h3>
@@ -1798,7 +1798,7 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
 
                     <!-- Footer -->
                     <div style="text-align: center; margin-top: 12px;">
-                        <p style="font-size: 0.7em; color: #767676;">Plataforma de Formación de Adultos ASC</p>
+                        <p style="font-size: 0.7em; color: #767676;">Plataforma de Formación ASC</p>
                     </div>
                 </div>
 
@@ -1844,6 +1844,9 @@ html[data-theme="dark"] .module a:hover { color: #adc8fb; }
         contentModules: 7,
         googleScriptUrl: "https://script.google.com/macros/s/AKfycbxxZBp6XpmdRzZS0BXO02WMq31K5FUU8-Mqzc2Sj0PcwB3cMcrhIqbHQA0naUQb5mgBWw/exec",
         lineName: "Programa de Jóvenes",
+        platformName: "Plataforma de Formación ASC",
+        shareHashtags: "#ScoutsSiempreListos #ASC",
+        defaultStudentName: "Scout",
         achievements: [{"id":"achievement-1","emoji":"🧩","name":"Conozco los cargos","unlockOnModule":2},{"id":"achievement-2","emoji":"🗳️","name":"Preparo una asamblea","unlockOnModule":3},{"id":"achievement-3","emoji":"🧭","name":"Coordino sin hacerlo todo","unlockOnModule":4},{"id":"achievement-4","emoji":"📣","name":"Comunico con sentido","unlockOnModule":5},{"id":"achievement-5","emoji":"🌍","name":"Conozco los ejes","unlockOnModule":6},{"id":"achievement-6","emoji":"🏛️","name":"Sé dónde está la Red","unlockOnModule":7},{"id":"achievement-7","emoji":"✅","name":"Preparo el relevo","unlockOnModule":8},{"id":"achievement-8","emoji":"⭐","name":"Hago que los proyectos se encuentren","unlockOnModule":-1}]
     };
 
@@ -2208,7 +2211,8 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         var avisoAnotaciones = anotaciones > 0
             ? '<p style="color: #636363; margin-top: 10px;">Tienes <strong>' + anotaciones +
               '</strong> anotaciones guardadas (reflexiones, compromisos o planes). ' +
-              'Lo que escribes <strong>no se recupera por correo</strong>: se queda en el navegador donde lo escribiste. ' +
+              'Lo que escribes <strong>no se recupera por correo</strong>: tu copia está en el navegador donde lo escribiste. ' +
+              '(Las reflexiones las recibe también el equipo de formación; tu compromiso del cierre, no.) ' +
               'Abre el curso en ese dispositivo para verlas.</p>'
             : '';
 
@@ -2221,7 +2225,7 @@ function aplicarAvanceRecuperado_(data, email, msgDiv) {
         }
         showModule(lastModule > 0 ? lastModule : 1);
     } else {
-        var reason = (data && (data.error || data.message)) || 'No se encontro avance asociado a este correo.';
+        var reason = (data && (data.error || data.message)) || 'No se encontró avance asociado a este correo.';
         // Un codigo errado no es "no tienes cuenta": se dice que hacer con el codigo.
         if (data && data.data && data.data.codeError) {
             msgDiv.innerHTML = '<p style="color: #B34700; font-weight: 600;">⚠️ ' + escapeHtml(reason) + '</p>' +
@@ -3004,7 +3008,7 @@ function generateCertificate() {
         : issued.score;
     var fechaISO = esNuevo ? date.toISOString() : (issued.date || date.toISOString());
 
-    if (el('studentName')) el('studentName').textContent = userProfile.fullName || 'Adulto Scout';
+    if (el('studentName')) el('studentName').textContent = userProfile.fullName || COURSE_CONFIG.defaultStudentName || 'Adulto Scout';
     if (el('certDate')) el('certDate').textContent = new Date(fechaISO).toLocaleDateString('es-CO');
     if (el('totalTime')) el('totalTime').textContent = studyTime;
     if (el('certGroup')) el('certGroup').textContent = userProfile.group || 'N/A';
@@ -3122,7 +3126,7 @@ function downloadCertificatePDF() {
     var totalTime = _txt('totalTime', '');
     var courseName = (COURSE_CONFIG.certificateCourseName || COURSE_CONFIG.title || '').toUpperCase();
     var courseDescription = COURSE_CONFIG.certificateDescription ||
-        'ha completado exitosamente el curso de formación de la Plataforma de Formación de Adultos ASC';
+        'ha completado exitosamente el curso de formación de la ' + (COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC');
 
     // Cargar logos
     var ascImg = cert.querySelector('img[src*="logo-asc"]');
@@ -3183,7 +3187,7 @@ function downloadCertificatePDF() {
         // lo declara cada curso; si el HTML viene de un builder viejo que no lo emite,
         // se cae a un neutro antes que afirmar una linea equivocada (era 'Formación de
         // Adultos en el Movimiento' para las cuatro, falso en DI y en PJ).
-        pdf.text(COURSE_CONFIG.lineName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
+        pdf.text(COURSE_CONFIG.lineName || COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, y, { align: 'center' });
         y += 5;
 
         // --- Línea divisoria morada ---
@@ -3303,7 +3307,8 @@ function downloadCertificatePDF() {
         pdf.setFont('helvetica', 'normal');
         pdf.setFontSize(7);
         pdf.setTextColor(150, 150, 150);
-        pdf.text('Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
+        // ADR-090: un curso cuyo destinatario no es adulto declara su platformName (build-course.js).
+        pdf.text(COURSE_CONFIG.platformName || 'Plataforma de Formación de Adultos ASC', pageW / 2, pageH - 16, { align: 'center' });
         pdf.setFontSize(6);
         // ADR-128: el pie dice DONDE se verifica y, en el PDF, se puede pulsar con el
         // codigo ya puesto. Antes decia «en la plataforma web» sin decir cual.
@@ -3339,7 +3344,7 @@ function shareResults() {
     var text = '¡He completado el curso ' + COURSE_CONFIG.title + '! 🏕️\n\n' +
         'Certificado: ' + document.getElementById('certCode').textContent + '\n' +
         'Puntuación: ' + document.getElementById('finalScore').textContent + '%\n\n' +
-        '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC';
+        (COURSE_CONFIG.shareHashtags || '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC');
     if (navigator.share) {
         navigator.share({ title: COURSE_CONFIG.title + ' Completado', text: text });
     } else {

@@ -3,7 +3,7 @@
   "title": "Rama Nómadas Scout (Comunidad)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El curso de rama para quienes acompañan la adolescencia tardía. Vas a reencontrarte con Andrés, que a los catorce y medio empieza su Etapa de Transición desde la Tropa, y a entender el cambio que define esta rama: en la Comunidad las decisiones de los jóvenes salen de la unidad y aterrizan en el territorio.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-08",
   "icon": "🧗",
   "duration": "70 minutos",
   "level": 2,
@@ -205,7 +205,7 @@
             "options": [
               "Lo apoyas y la vereda se ejecuta tal como la decidieron; tu parte es revisar con ellos permisos, transporte y riesgos.",
               "Lo apoyas y la vereda pasa al Consejo de Grupo para que la ratifique; tu parte es revisar permisos, transporte y riesgos.",
-              "Lo apoyas y la vereda se ejecuta tras una visita previa a la finca; tu parte es revisar con ellos permisos y riesgos."
+              "Lo apoyas y la vereda queda para el otro ciclo, tras un campamento más en la finca; tu parte es revisar con ellos los riesgos."
             ],
             "correctIndex": 0,
             "evidencia": "Participación real significa que la decisión puede salir distinta de lo que tú habrías hecho, y que igual se ejecuta."

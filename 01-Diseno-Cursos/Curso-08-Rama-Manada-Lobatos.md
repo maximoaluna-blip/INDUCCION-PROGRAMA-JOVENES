@@ -4,7 +4,7 @@
 
 > Vertical slice del Nivel 2. Elegido como primer curso de rama por tener el material fuente más completo (Guía de Dirigente de Manada 2026, 69 pp. + Manual de Presentación y Buen Orden de la Manada) y por ser la rama-patrón ya auditada en la app complementaria PROGRAMA SCOUT. Se replica el patrón a los Cursos 7, 9, 10 y 11 (las otras 4 ramas).
 >
-> **El JSON manda (ADR-073).** El 22/11/2026 este diseño se sincronizó con `borradores/rama-manada-lobatos.json` (contentVersion 2026-11-22): quizzes completos, duración, textos corregidos y numeración de cursos. Si vuelven a diferir, vale el JSON.
+> **El JSON manda (ADR-073).** El 22/11/2026 este diseño se sincronizó con `borradores/rama-manada-lobatos.json` (contentVersion 2026-11-22): quizzes completos, duración, textos corregidos y numeración de cursos. Si vuelven a diferir, vale el JSON. El 08/12/2026 (contentVersion 2026-12-08) se llevaron al texto del JSON la P3 de la L5 y la P2 de la L6, con sus distractores nuevos (relectura de frases de seguridad, `docs/decisiones-2026-11/PJ/relecturas-seguridad-2026-12-08.md`); las demás preguntas de este diseño pueden seguir en una versión anterior.
 >
 > **Sin cursos habilitantes** (decisión 11-jul-2026, `CLAUDE.md` §5.3, `DECISIONES.md` ADR-019): este curso no bloquea ni está bloqueado por ningún otro. El Nivel 1 y el Curso 25 (A Salvo del Peligro) se recomiendan en la ficha, no se exigen técnicamente.
 
@@ -23,7 +23,7 @@
 | Audiencia primaria | Dirigentes que acompañan (o van a acompañar) la rama Manada, y Asistentes de la unidad (7–10 años). |
 | Recomendado antes | Ninguno es obligatorio. Para aprovechar mejor el curso: Nivel 1 completo (Cursos 1–6) y, en paralelo, el Curso 25 — A Salvo del Peligro. |
 | Logro final | "Guardián de la Selva" |
-| `contentVersion` | `2026-11-22` |
+| `contentVersion` | `2026-12-08` |
 
 ---
 
@@ -298,11 +298,11 @@ Parafrasea directamente a la Guía de Dirigente de Manada 2026: *"El Viejo Lobo 
 > b) _Que la caminata está bien ahí, pero lo de contar su tristeza va en la Senda del corazón: es afectividad._  ✅
 > c) _Que la caminata está bien ahí, pero lo de contar su tristeza va en la Senda de la unidad: es con la Manada._
 
-> **P3.** Para el sábado de la salida al parque de siempre se anuncia llovizna, sin tormenta ni alerta. Un dirigente propone cambiarla por una charla en el salón sobre el bosque. ¿Qué le dices?
+> **P3** (texto del JSON, relectura del 08/12/2026). Para el sábado de la caminata por el parque se anuncia lluvia suave, sin tormenta ni alerta. Un dirigente duda si salir. Según la lección, ¿qué le dices?
 >
-> a) _Que hagan la charla: con fotos y relatos de la Selva el bosque se puede enseñar igual de bien adentro._
-> b) _Que la pasen a un sábado seco: una salida con lluvia se aprovecha poco y los lobatos se distraen._
-> c) _Que salgan con impermeable: caminar bajo la llovizna también enseña, y el parque es seguro y conocido._  ✅
+> a) _Que salgan con impermeable: no hace falta un día perfecto, y caminar bajo la lluvia deja lecciones que no se olvidan._  ✅
+> b) _Que salgan con impermeable, pero sin esperar nada de la lluvia: es un fondo que se aguanta, no algo que les enseñe._
+> c) _Que la cambien por el salón: con fotos y relatos, una buena explicación reemplaza lo que los lobatos viven afuera._
 
 **Logro:** "Trazo las Sendas".
 
@@ -338,11 +338,11 @@ Parafrasea directamente a la Guía de Dirigente de Manada 2026: *"El Viejo Lobo 
 > b) _Deja que el juego se desarme y, después, conversa con la seisena sobre qué pasó y qué cambiarían._  ✅
 > c) _Deja que sigan un rato y luego lo reorganiza él, explicándoles con calma qué falló y por qué._
 
-> **P2.** En pleno juego, un lobato le pega una y otra vez a un compañero de su seisena. Según la lección, ¿qué hace el Viejo Lobo?
+> **P2** (texto del JSON, relectura del 08/12/2026). En pleno juego, un lobato le pega una y otra vez a un compañero de su seisena. Según lo que la lección llama firmeza con ternura, ¿qué hace el Viejo Lobo?
 >
-> a) _Detiene el juego, protege al compañero, le recuerda la norma que ya conocen y aplica la consecuencia acordada._  ✅
-> b) _Detiene el juego, protege al compañero y hace que el lobato pida perdón frente a toda la Manada reunida._
-> c) _Detiene el juego, protege al compañero y lo saca el resto de la tarde, aunque nadie les dijo antes la norma._
+> a) _Detiene el juego, protege al compañero, le recuerda con calma una norma clara que la Manada ya conoce y aplica una consecuencia coherente._  ✅
+> b) _Detiene el juego, protege al compañero y le pide con calma que se disculpe, sin nombrarle la norma para que no lo sienta como un regaño._
+> c) _Detiene el juego, protege al compañero, le recuerda con calma una norma clara que la Manada ya conoce y no aplica consecuencia, por calidez._
 
 > **P3.** Un Viejo Lobo entusiasta le entrega al Consejo de Roca el presupuesto del semestre y la logística del campamento: transporte y permisos. Según la lección, ¿qué pasa?
 >

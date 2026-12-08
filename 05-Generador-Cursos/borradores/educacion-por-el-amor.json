@@ -3,7 +3,7 @@
   "title": "La Educación por el Amor",
   "subtitle": "La apuesta de Baden-Powell en Ginebra, 1922",
   "description": "El segundo curso de la Línea Programa de Jóvenes y la brújula ética del Programa. En ~30 minutos vas a distinguir la educación por el temor de la educación por el amor en escenas de tu unidad, relacionar los 4 objetivos de la instrucción con las 6 áreas de crecimiento y formular tu propio compromiso de práctica.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-08",
   "icon": "💗",
   "duration": "30 minutos",
   "level": 1,
@@ -292,7 +292,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Piensa en un lobato que, en un campamento de la Manada y a la vista de sus dirigentes, se pasa la tarde intentando prender fuego con pedernal sin que nadie se lo pida, y el sábado siguiente vuelve a intentarlo. Nadie le prometió un premio ni lo amenazó. Lo que lo mueve es lo que B-P puso en el centro."
+          "text": "Piensa en un lobato que, en una salida de la Manada, se pasa la tarde buscando huellas de animales y comparándolas con un dibujo sin que nadie se lo pida, y el sábado siguiente vuelve a buscarlas. Nadie le prometió un premio ni lo amenazó. Lo que lo mueve es lo que B-P puso en el centro."
         },
         {
           "type": "heading",

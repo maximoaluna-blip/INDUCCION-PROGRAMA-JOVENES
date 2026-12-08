@@ -3,7 +3,7 @@
   "title": "Rama Lobatos (Manada)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El primer curso de rama del Nivel 2 de la Línea Programa de Jóvenes. En ~45 minutos vas a acompañar a Andrés, un lobato de 7 años, desde su llegada a la Manada hasta su Gran Salto hacia la Tropa: el marco simbólico de La Fantasía y su fondo motivador, El Libro de las Tierras Vírgenes, las seisenas sin jefes fijos, las seis Sendas de la progresión y tu rol como Viejo Lobo — facilitador, no jefe.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "icon": "🐺",
   "duration": "45 minutos",
   "level": 2,
@@ -519,7 +519,7 @@
             "text": "Para el sábado de la caminata por el parque se anuncia lluvia suave, sin tormenta ni alerta. Un dirigente duda si salir. Según la lección, ¿qué le dices?",
             "options": [
               "Que salgan con impermeable: no hace falta un día perfecto, y caminar bajo la lluvia deja lecciones que no se olvidan.",
-              "Que la pasen a un sábado seco: un día perfecto en la naturaleza les deja a los lobatos lecciones que no se olvidan.",
+              "Que salgan con impermeable, pero sin esperar nada de la lluvia: es un fondo que se aguanta, no algo que les enseñe.",
               "Que la cambien por el salón: con fotos y relatos, una buena explicación reemplaza lo que los lobatos viven afuera."
             ],
             "correctIndex": 0,
@@ -601,7 +601,7 @@
             "text": "En pleno juego, un lobato le pega una y otra vez a un compañero de su seisena. Según lo que la lección llama firmeza con ternura, ¿qué hace el Viejo Lobo?",
             "options": [
               "Detiene el juego, protege al compañero, le recuerda con calma una norma clara que la Manada ya conoce y aplica una consecuencia coherente.",
-              "Detiene el juego, protege al compañero, le explica con calma una norma clara que la Manada aún no conocía y aplica una consecuencia coherente.",
+              "Detiene el juego, protege al compañero y le pide con calma que se disculpe, sin nombrarle la norma para que no lo sienta como un regaño.",
               "Detiene el juego, protege al compañero, le recuerda con calma una norma clara que la Manada ya conoce y no aplica consecuencia, por calidez."
             ],
             "correctIndex": 0,

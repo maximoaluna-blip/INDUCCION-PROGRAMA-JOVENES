@@ -3,7 +3,7 @@
   "title": "Rama Rovers (Clan)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El último curso de rama, y el único cuyos protagonistas son mayores de edad. Vas a acompañar a Sebastián desde el día que llega al Clan hasta su Partida Rover, y a entender el cambio que define esta rama: aquí tu trabajo es volverte innecesario.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-08",
   "icon": "🏔️",
   "duration": "80 minutos",
   "level": 2,
@@ -738,7 +738,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Antes de los números, quédate con el destino, que es lo único que no se mueve: <strong>las seis áreas de crecimiento en los tres niveles, con al menos la mitad de sus competencias en cada nivel</strong>. Los topes de cada fase te van a importar mucho; las cuentas de cada fase, menos: están en las tarjetas para que las consultes cuando las necesites."
+          "text": "Antes de los números, quédate con el destino, que es lo único que no se mueve: <strong>las seis áreas de crecimiento en los tres niveles, con al menos la mitad de sus competencias en cada nivel</strong> (así lo pide la <em>Guía de Dirigente de Clan</em>, §8.7.4, p. 45; el <em>Modelo de Aplicación</em> trae una regla general para todas las ramas que no coincide en las cifras, y está en consulta). Los topes de cada fase te van a importar mucho; las cuentas de cada fase, menos: están en las tarjetas para que las consultes cuando las necesites."
         },
         {
           "type": "method-grid",

@@ -195,7 +195,7 @@ Este hook se enuncia en la lección 4 y atraviesa todo el curso. Su función es 
 
 1. **`info-box`** — Idea central de la lección.
 2. **`paragraph`** — Apertura: _"Si la educación por el temor se sostiene en el castigo, la recompensa, la vanidad y la competencia, ¿en qué se sostiene la educación por el amor? B-P no hizo una lista con ese nombre, pero su informe vuelve una y otra vez sobre cuatro ideas."_
-2b. **`paragraph`** — Ancla concreta: _"Piensa en un lobato que, en un campamento de la Manada y a la vista de sus dirigentes, se pasa la tarde intentando prender fuego con pedernal sin que nadie se lo pida, y el sábado siguiente vuelve a intentarlo. Nadie le prometió un premio ni lo amenazó. Lo que lo mueve es lo que B-P puso en el centro."_
+2b. **`paragraph`** — Ancla concreta: _"Piensa en un lobato que, en una salida de la Manada, se pasa la tarde buscando huellas de animales y comparándolas con un dibujo sin que nadie se lo pida, y el sábado siguiente vuelve a buscarlas. Nadie le prometió un premio ni lo amenazó. Lo que lo mueve es lo que B-P puso en el centro."_
 3. **`heading` (nivel 3)** — _"Las 4 ideas que sostienen la educación por el amor"_
 4. **`method-grid`** — las 4 ideas con icono y color (cálidos, vivos):
     - 🤝 **Autoeducación voluntaria** — En palabras sencillas: el joven aprende porque quiere, no porque le obligan. La obligación produce obediencia; el deseo produce aprendizaje.
@@ -447,3 +447,5 @@ Este hook se enuncia en la lección 4 y atraviesa todo el curso. Su función es 
 _Documento de diseño del Curso 2, versión inicial — 28 de mayo de 2026. Fuente angular: "La Educación por el Amor en sustitución de la Educación por el Temor", informe de Baden-Powell, Ginebra, 1 de agosto de 1922 (reedición OMMS 2007). Validado contra el marco metodológico de la plataforma._
 
 _Sincronizado con el JSON (`contentVersion` 2026-11-22) el 22/11/2026 por el decisor: quizzes de 3 preguntas, info-box de insignias en la L3, cuatro ideas en la L4 (tarjeta 4 sin la atribución a Holmes), PNPJ sin la lista de nombres en la L5, logro 5 «Veo el parecido con las áreas», objetivos 3 y 4 ajustados a lo que el curso enseña._
+
+_08/12/2026 (`contentVersion` 2026-12-08): el ancla de la L4 cambia el pedernal por huellas de animales. La Guía de Dirigente de Manada 2026 (§7.2.2) solo contempla «encender una fogata con ayuda»; un lobato con una herramienta de fuego toda la tarde no es un ejemplo que se deba normalizar. Ver `docs/decisiones-2026-11/PJ/relecturas-seguridad-2026-12-08.md`._

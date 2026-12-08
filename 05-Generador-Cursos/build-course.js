@@ -449,7 +449,7 @@ function renderReflection(moduleId, reflection) {
                 <div class="reflection-area">
                     <h4>🤔 Reflexión Personal</h4>
                     <p>${reflection.prompt}</p>
-                    <textarea id="reflection-${moduleId}" placeholder="Escribe tu reflexión aquí..." onchange="saveReflection(${moduleId}, this.value)"></textarea>
+                    <textarea id="reflection-${moduleId}" placeholder="Escribe tu reflexión aquí (la lee también el equipo de formación; no pongas nombres de personas)" onchange="saveReflection(${moduleId}, this.value)"></textarea>
                 </div>`;
 }
 
@@ -540,7 +540,7 @@ function buildRegistrationModule(course) {
                     </div>
                     <div class="form-group">
                         <label for="age">Edad <span class="opcional-label">(opcional)</span></label>
-                        <input type="number" id="age" name="age" min="0" placeholder="Ej: 35">
+                        <input type="number" id="age" name="age" min="0" placeholder="Tu edad en años">
                     </div>
                     <div class="form-group">
                         <label for="group">Grupo Scout</label>
@@ -697,7 +697,7 @@ function buildCertificateModule(course, certModuleId) {
 
                     <!-- Footer -->
                     <div style="text-align: center; margin-top: 12px;">
-                        <p style="font-size: 0.7em; color: #767676;">Plataforma de Formación de Adultos ASC</p>
+                        <p style="font-size: 0.7em; color: #767676;">${platformName(course)}</p>
                     </div>
                 </div>
 
@@ -786,7 +786,7 @@ function buildHTML(course) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${course.title} - Plataforma de Formación de Adultos ASC</title>
+    <title>${course.title} - ${platformName(course)}</title>
     <link rel="icon" type="image/svg+xml" href="${assetPrefix}/favicon.svg">
     <link rel="icon" type="image/png" href="${assetPrefix}/logo-asc.png">
     <link rel="stylesheet" href="${assetPrefix}/dark-theme.css">
@@ -855,6 +855,9 @@ ${certificateHtml}
         contentModules: ${contentModules},
         googleScriptUrl: ${JSON.stringify(googleUrl)},
         lineName: "Programa de Jóvenes",
+        platformName: ${JSON.stringify(platformName(course))},
+        shareHashtags: ${JSON.stringify(esJoven(course) ? '#ScoutsSiempreListos #ASC' : '#ScoutsSiempreListos #AdultosEnElMovimiento #ASC')},
+        defaultStudentName: ${JSON.stringify(esJoven(course) ? 'Scout' : 'Adulto Scout')},
         achievements: ${JSON.stringify(course.achievements)}
     };
 
@@ -867,6 +870,11 @@ ${jsEngine}
 </body>
 </html>`;
 }
+
+// ADR-090: si el curso declara registration.motivationLabel, su destinatario no es un adulto
+// (consejero-juvenil, red-de-jovenes): ni el pie, ni el título, ni el hashtag lo llaman adulto.
+function esJoven(course) { return !!(course.registration && course.registration.motivationLabel); }
+function platformName(course) { return esJoven(course) ? 'Plataforma de Formación ASC' : 'Plataforma de Formación de Adultos ASC'; }
 
 // --- Generar y guardar ---
 const html = buildHTML(course);

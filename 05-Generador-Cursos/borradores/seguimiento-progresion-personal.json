@@ -3,7 +3,7 @@
   "title": "Seguimiento de la Progresión Personal",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El primero de los tres cursos operativos, y el que sirve a las cinco ramas a la vez. Cómo mirar con intención, registrar lo justo y acordar un paso siguiente, sin que el seguimiento se convierta en papeleo. Los instrumentos oficiales llegan al final, y a propósito.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-08",
   "icon": "🛠️",
   "duration": "65 minutos",
   "level": 2,
@@ -1157,7 +1157,7 @@
         },
         {
           "type": "info-box",
-          "text": "📥 <strong>Dónde conseguirlos.</strong> Los tres los publica la Dirección Nacional de Programa de Jóvenes en la <strong>biblioteca virtual</strong> de la Asociación —<em>scout.org.co/biblioteca</em>, sección DNPJ—. Búscalos por el nombre exacto: <em>Archivo Base de Oportunidades de Aprendizaje</em>, <em>Registro Acompañamiento Progresión Personal</em> y <em>Herramienta - Registro y Acompañamiento Progresión Personal</em>, que es la versión web. La tercera casi nadie sabe que existe: nómbrala completa y la encuentras."
+          "text": "📥 <strong>Dónde conseguirlos.</strong> Los tres los publica la Dirección Nacional de Programa de Jóvenes en la <strong>biblioteca virtual</strong> de la Asociación —<em>scout.org.co/biblioteca</em>, sección DNPJ—. Búscalos por el nombre exacto: <em>Archivo Base de Oportunidades de Aprendizaje</em>, <em>Registro Acompañamiento Progresión Personal</em> y <em>Herramienta - Registro y Acompañamiento Progresión Personal</em>, que es la versión web. La tercera casi nadie sabe que existe: nómbrala completa y la encuentras. Si acompañas un Clan, ojo: el recordatorio de fases que muestra la herramienta para Rovers no coincide con la <em>Guía de Dirigente de Clan</em> (§8.7.2–8.7.4, pp. 43–45); para las fases del PARCE, guíate por la Guía."
         },
         {
           "type": "heading",

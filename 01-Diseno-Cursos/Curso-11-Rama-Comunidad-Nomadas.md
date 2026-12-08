@@ -45,7 +45,7 @@ Ninguna se inventa ni se esconde. Se resuelven con criterio explícito, y las qu
 | Duración declarada | **63 minutos** — ver §4-bis y el **ADR-047**. Es uno de los cursos más extensos de la plataforma (pendiente de remedir tras los recortes del 22/11/2026) |
 | Módulos | 8 (1 de registro + **7 de contenido**) |
 | Destinatario | Dirigentes de Comunidad y quienes van a abrir una |
-| `contentVersion` | 2026-11-22 |
+| `contentVersion` | 2026-12-08 |
 
 ---
 
@@ -191,7 +191,11 @@ Veredicto **APTO CON MEJORAS** (1 alto, 5 medios, 4 bajos). Regla ciega estimada
 | N1 + punto medio | Quizzes L2-P3, L4-P1, L4-P3, L5-P2, L5-P3, L6-P1, L6-P2, L6-P3 | Fuera los absolutos del distractor de exceso. Se rompe el molde de la correcta en el medio: o los dos distractores caen del mismo lado (L2-P3, L5-P3, L6-P1, L6-P2, L8-P1) o las finalistas difieren en un dato de la lección (L4-P3 Equipo frente a Grupo de Trabajo, L5-P2 ambiente de referencia, L6-P3 con los vecinos o sin ellos) o la tesis queda como cebo (L4-P1 hablar de último). Sin oveja negra, sin markup, ninguna correcta extremo de longitud por ≥ 12 | ADR-073/090/099/148, CHECKLIST §A-bis |
 | H10 | Este diseño, §1 y §4-bis | 63 minutos; el «hay que acertar las dos» de §4-quater es histórico y se deja | — |
 
-**Sigue pendiente (orquestador):** remedir la duración, compilar, medir la regla ciega con dos lectores nuevos y la fuga de conjunto (ADR-148, ADR-090), y la relectura humana de la frase de seguridad de L2-P3 (permisos, transporte y riesgos).
+**Sigue pendiente (orquestador):** remedir la duración, compilar, medir la regla ciega con dos lectores nuevos y la fuga de conjunto (ADR-148, ADR-090), y la relectura humana de la frase de seguridad de L2-P3 (permisos, transporte y riesgos). *(Relectura hecha el 08/12/2026: ver abajo.)*
+
+### Relectura de seguridad del 08/12/2026 (decisor; registro en `docs/decisiones-2026-11/PJ/relecturas-seguridad-2026-12-08.md`)
+
+`contentVersion` 2026-12-08. **L2-P3:** la correcta («se ejecuta tal como la decidieron; tu parte es revisar con ellos permisos, transporte y riesgos») no normaliza nada inseguro y la sostiene la *Guía de Comunidad* (DURASLID «Seguras», p. 13; análisis previo de riesgos, p. 46). La C decía «se ejecuta tras una visita previa a la finca», que se lee como un reconocimiento de seguridad (prudente) aunque nombra el lugar equivocado; pasa a «la vereda queda para el otro ciclo, tras un campamento más en la finca; tu parte es revisar con ellos los riesgos»: falsa por la idea de la lección (la decisión ajena igual se ejecuta) y sin disfrazarse de medida de seguridad. Los dos distractores siguen del mismo lado (control adulto); longitudes 118 / 121 / 126.
 
 ---
 
