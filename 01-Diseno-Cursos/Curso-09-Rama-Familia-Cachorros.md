@@ -1,5 +1,7 @@
 # Diseño del Curso 9 — 🐻 Rama Cachorros (Familia)
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca, Familia-03 a 05):** en la L8 se sumó cómo cuenta *Mi Libro de Huellas* las Dentelladas de Fuego, Felicidad y Aire (texto distinto al de la Guía, mismo sentido: **contradicción en consulta**, la cita de la Guía no cambia) y que cada Cachorro lleva su Libro de Huellas, donde el Viejo Lobo marca Dentelladas y especialidades; en la L9 se cuentan los dos correos (asalvodelpeligro@ de la Guía e incidentes@ de la Coordinación Nacional de Gestión de Incidentes del Libro de Huellas), **en consulta**. El JSON manda; detalle en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 **Línea:** Programa de Jóvenes · **Nivel:** 2 (Profundización por rama y práctica pedagógica) · **Posición:** curso de rama, el segundo construido del Nivel 2.
 
 > La rama de la primera infancia: niñas y niños de **5 y 6 años**. Fuente angular: **Guía para el Dirigente de Familia de Cachorros** (DNPJ 2026, 83 pp.), complementada por **Cómo Crear una Familia de Cachorros** (DNPJ-2026-065, 23 pp.) y el **Modelo de Aplicación 2026**.

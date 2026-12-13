@@ -3,7 +3,7 @@
   "title": "Rama Scouts (Tropa)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El curso de rama para quienes acompañan la adolescencia temprana. Vas a acompañar a Andrés, que acaba de dar el Gran Salto desde la Manada, y a entender el cambio que hace difícil esta rama: en la Tropa los Scouts deciden solos.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-13",
   "icon": "⚜️",
   "duration": "60 minutos",
   "level": 2,
@@ -124,7 +124,7 @@
         },
         {
           "type": "info-box",
-          "text": "🏛️ <strong>Quién se sienta en cada espacio.</strong> En el <strong>Consejo de Patrulla</strong> manda la patrulla sola: <em>«planifican, distribuyen tareas, revisan acuerdos y evalúan sus actividades»</em>. En la <strong>Corte de Honor</strong> se sientan <strong>los Guías junto con el equipo de dirigentes</strong>, y ahí se coordina la vida de la Tropa y se reconocen los avances. Y hay un tercero que a veces se olvida: los <strong>espacios conjuntos de Tropa</strong>, la reunión general donde se comparten decisiones y se proyectan actividades comunes. <em>Su Guía de Dirigente los resume así: existen para que los scouts sean protagonistas activos, «y no simples ejecutores de decisiones adultas».</em>"
+          "text": "🏛️ <strong>Quién se sienta en cada espacio.</strong> En el <strong>Consejo de Patrulla</strong> manda la patrulla sola: <em>«planifican, distribuyen tareas, revisan acuerdos y evalúan sus actividades»</em>. En la <strong>Corte de Honor</strong> se sientan <strong>los Guías con los dirigentes</strong>, y ahí se coordina la vida de la Tropa y se reconocen los avances. Tu Guía de Dirigente dice <em>«los guías y el equipo de dirigentes»</em>; el <em>Diario de Exploración</em> de tus Scouts dice que la conforman <em>«los guías y subguías de patrulla, junto con el jefe y subjefe de Tropa»</em>. Y hay un tercero que a veces se olvida: los <strong>espacios conjuntos de Tropa</strong>, la reunión general donde se comparten decisiones y se proyectan actividades comunes. <em>Su Guía de Dirigente los resume así: existen para que los scouts sean protagonistas activos, «y no simples ejecutores de decisiones adultas».</em>"
         }
       ],
       "reflection": {
@@ -147,12 +147,12 @@
           {
             "text": "Quieres coordinar la vida de la Tropa para el próximo trimestre y reconocer los avances de varios Scouts. ¿En qué espacio lo haces?",
             "options": [
-              "En la Corte de Honor, con los Guías y el equipo de dirigentes, y luego cada Guía lo lleva a su patrulla.",
+              "En la Corte de Honor, con los Guías y los dirigentes de la Tropa, y luego cada Guía lo lleva a su patrulla.",
               "En el Consejo de cada patrulla, con su Guía presente, para que cada una aporte al plan y celebre a los suyos.",
               "En el espacio conjunto de Tropa, con todos los Scouts, para que el plan y los avances se decidan entre todos."
             ],
             "correctIndex": 0,
-            "evidencia": "En la Corte de Honor se sientan los Guías junto con el equipo de dirigentes, y ahí se coordina la vida de la Tropa y se reconocen los avances."
+            "evidencia": "En la Corte de Honor se sientan los Guías con los dirigentes, y ahí se coordina la vida de la Tropa y se reconocen los avances."
           },
           {
             "text": "Un Jefe de Tropa con cinco patrullas termina agotado cada sábado, atendiendo él mismo a los treinta Scouts. ¿Qué le propones?",
@@ -200,7 +200,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Andrés viene de la Ley de la Manada —siete puntos en lenguaje de lobato—, y antes de eso los Cachorros tienen apenas dos artículos: <em>el Cachorro es alegre</em> y <em>el Cachorro cuida la naturaleza</em>. Aquí, por primera vez, recibe la Ley Scout completa. No empieza de cero: lo que vivió antes era la puerta de entrada a esta. Y si la comparas con tu Guía de Dirigente vas a ver pequeñas diferencias (por ejemplo, \"raza\" donde la Política dice \"etnia\"): manda el texto de la Política."
+          "text": "Andrés viene de la Ley de la Manada —siete puntos en lenguaje de lobato—, y antes de eso los Cachorros tienen apenas dos artículos: <em>el Cachorro es alegre</em> y <em>el Cachorro cuida la naturaleza</em>. Aquí, por primera vez, recibe la Ley Scout completa. No empieza de cero: lo que vivió antes era la puerta de entrada a esta. Y si la comparas con tu Guía de Dirigente o con el <em>Diario de Exploración</em> de tus Scouts vas a ver pequeñas diferencias (por ejemplo, \"raza\" donde la Política dice \"etnia\"): manda el texto de la Política."
         },
         {
           "type": "info-box",
@@ -278,7 +278,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<strong>Entre 6 y 8 Scouts, idealmente.</strong> Y la Guía de 2023 es tajante sobre el criterio: <em>\"no se debe forzar a los y las scouts a pertenecer a una patrulla en la cual ellos no se sientan cómodos, ellos se agruparán por afinidad de gustos y por lazos de amistad\"</em>. Pueden ser <strong>heterogéneas en edades y en género</strong> (p. 9 del PDF)."
+          "text": "<strong>Entre 6 y 8 Scouts, idealmente.</strong> Y la Guía de 2023 es tajante sobre el criterio: <em>\"no se debe forzar a los y las scouts a pertenecer a una patrulla en la cual ellos no se sientan cómodos, ellos se agruparán por afinidad de gustos y por lazos de amistad\"</em>. Pueden ser <strong>heterogéneas en edades y en género</strong> (p. 9 del PDF). La <em>Guía de Dirigente de Tropa</em> de 2026 da la misma cifra (<em>«idealmente por seis a ocho scouts»</em>, p. 27 del PDF); el <em>Diario de Exploración</em> de tus Scouts acepta patrullas desde 4."
         },
         {
           "type": "info-box",

@@ -108,14 +108,14 @@
         },
         {
           "type": "paragraph",
-          "text": "El Programa de Jóvenes tiene una estructura que va de la nación a la región. La <em>Política Nacional de Programa de Jóvenes</em> pide, en la nación y en la región, <em>«un responsable»</em> del Programa y <em>«un equipo»</em>. En el <em>Manual de Cargos, Perfiles y Funciones por Competencias</em> esos responsables tienen ficha:"
+          "text": "El Programa de Jóvenes tiene una estructura que va de la nación a la región. La <em>Política Nacional de Programa de Jóvenes</em> pide, en la nación y en la región, <em>«un responsable»</em> del Programa y <em>«un equipo»</em>. En el <em>Manual de Cargos</em> (sus fichas por cargo, CNC-028-1) esos responsables tienen ficha:"
         },
         {
           "type": "method-grid",
           "items": [
             {
               "title": "En la nación",
-              "description": "La <strong>Dirección Nacional de Programa de Jóvenes</strong>, a cargo de un Director o Directora, y los <strong>comisionados nacionales</strong> de las ramas y de programas específicos, como Mundo Mejor.",
+              "description": "La <strong>Dirección Nacional de Programa de Jóvenes</strong>, a cargo de un Director o Directora, y los <strong>comisionados nacionales</strong> de las ramas y de programas específicos, como Scouts por los ODS.",
               "color": "#e3f2fd",
               "borderColor": "#1e88e5"
             },
@@ -127,15 +127,11 @@
             },
             {
               "title": "Las comisiones",
-              "description": "Los <strong>miembros de las comisiones</strong> regionales y nacionales, que apoyan la supervisión y la ejecución del Programa.",
+              "description": "Los <strong>miembros de las comisiones</strong>, que apoyan la supervisión y la ejecución del Programa (en la nación tienen ficha propia).",
               "color": "#fff3e0",
               "borderColor": "#fb8c00"
             }
           ]
-        },
-        {
-          "type": "info-box",
-          "text": "📌 <strong>Un nombre que no cuadra.</strong> Tu ficha y el <em>Reglamento</em> no llaman igual al cargo que encabeza el Programa en la nación. En la Lección 7, cuando subamos a ese nivel, lo aclaramos."
         },
         {
           "type": "heading",
@@ -146,7 +142,7 @@
           "type": "list",
           "items": [
             "Si tu cargo es regional, <strong>te nombra el Jefe Scout Regional</strong>, previo aval de la Dirección Nacional de Programa de Jóvenes (si eres comisionado de rama, el aval es el de la comisión nacional de tu rama). A los comisionados nacionales de rama los nombra el Director Nacional, con aval del Jefe Scout Nacional.",
-            "<strong>Respondes</strong> al Consejo Scout Regional, al Jefe Scout Regional, a la Dirección Nacional de Programa de Jóvenes y a los comisionados nacionales de rama en lo de su rama.",
+            "<strong>Respondes</strong>, según tu ficha, al Consejo Scout Regional y al Jefe Scout Regional. Las fichas del Director Nacional de Programa de Jóvenes y de los comisionados nacionales de rama te ponen, además, entre quienes les responden.",
             "<strong>No integras el Consejo Scout Regional.</strong> Lo dice tu ficha, y lo dice el <em>Reglamento Nacional</em> para todos los niveles: <em>«Los adultos que ejerzan cargos operativos en las ramas de los grupos, en las regiones o en la nación no podrán integrar los Consejos de su respectivo nivel»</em>.",
             "<strong>No puedes tener a la vez</strong> un cargo de dirección o liderazgo en la nación y otro en la región; ser parte de un equipo no cuenta, y tener además un cargo en tu Grupo está permitido.",
             "Si tu cargo es nacional, el <em>Reglamento</em> lo hace <strong>voluntario</strong>, sin remuneración, con un periodo de <strong>máximo dos años</strong> sujeto a la evaluación de desempeño: prepáralo desde el primer día para que otro lo reciba."
@@ -226,7 +222,7 @@
         },
         {
           "type": "info-box",
-          "text": "🌿 <strong>Y en tu rama, dos cosas que el <em>Manual</em> de 2020 no dice como hoy.</strong> Sus comisionados de rama son de <strong>Lobatos, Scout, Caminantes, Rover</strong> y del programa <strong>Mundo Mejor</strong>. <strong>«Caminantes» es el nombre viejo de la rama que hoy se llama Nómadas Scout</strong>, la de la Comunidad. Y el <em>Manual</em> es de 2020 y <strong>no tiene ficha de comisionado para la Familia de Cachorros, ni en la región ni en la nación</strong>. Si acompañas Familias en tu región, tu referencia de contenido es su Guía, igual que para sus dirigentes. Y si eres comisionado de Mundo Mejor, tu ficha cambia la función del crecimiento por los programas del marco Mundo Mejor."
+          "text": "🌿 <strong>Y en tu rama, dos cosas que las fichas no dicen igual.</strong> Hay ficha de comisionado regional para <strong>Cachorros, Lobatos, Scouts, Nómadas Scout y Rovers</strong>, y para el programa <strong>Mundo Mejor</strong>. Tu ficha de Comisionado Regional de Programa de Jóvenes, en cambio, enumera entre quienes te responden a los de <strong>Lobatos, Scout, Caminantes, Rover, Mundo Mejor y Cultura</strong>: <strong>«Caminantes» es el nombre viejo de la rama que hoy se llama Nómadas Scout</strong>, la de la Comunidad; «Cultura» no tiene ficha propia; y Cachorros no aparece en tu lista, aunque la ficha del comisionado regional para Cachorros dice que te responde a ti. Si acompañas Familias en tu región, tu referencia de contenido es su Guía, igual que para sus dirigentes. Y si eres comisionado de Mundo Mejor, tu ficha cambia la función del crecimiento por los programas del marco Mundo Mejor."
         }
       ],
       "reflection": {
@@ -334,7 +330,7 @@
         },
         {
           "type": "info-box",
-          "text": "🌿 <strong>Y en tu rama, qué se acompaña.</strong> Si eres comisionado de rama, lo que acompañas es lo que enseñan los cursos de esa rama. <strong>Manada:</strong> la vida de la Selva y el Consejo de Roca. <strong>Tropa:</strong> el sistema de patrullas y la Corte de Honor. <strong>Comunidad:</strong> los proyectos de los equipos y el Congreso de Comunidad. <strong>Clan:</strong> los proyectos de los rovers y el Consejo de Clan. <strong>Mundo Mejor:</strong> los programas del marco Mundo Mejor aplicados en todas las ramas. Y en <strong>Familia</strong>, aunque no haya comisionado propio, la referencia es su Guía."
+          "text": "🌿 <strong>Y en tu rama, qué se acompaña.</strong> Si eres comisionado de rama, lo que acompañas es lo que enseñan los cursos de esa rama. <strong>Manada:</strong> la vida de la Selva y el Consejo de Roca. <strong>Tropa:</strong> el sistema de patrullas y la Corte de Honor. <strong>Comunidad:</strong> los proyectos de los equipos y el Congreso de Comunidad. <strong>Clan:</strong> los proyectos de los rovers y el Consejo de Clan. <strong>Mundo Mejor:</strong> los programas del marco Mundo Mejor aplicados en todas las ramas. Y en <strong>Familia</strong> acompaña el comisionado regional para Cachorros, y la referencia de contenido es su Guía."
         }
       ],
       "reflection": {
@@ -488,7 +484,7 @@
         {
           "type": "policy-quote",
           "label": "📖 Seguridad y control de actividades",
-          "source": "Manual de Cargos, Perfiles y Funciones por Competencias (DNAM, agosto 2020), ficha 2.2.16 Comisionado Regional de Programa de Jóvenes, competencia específica 10, p. 273 impresa (p. 281 del PDF).",
+          "source": "Manual de cargos – Comisionado Regional de Programa de Jóvenes (CNC-028-1), competencia 10, pp. 9-10.",
           "text": "Es la capacidad de prevenir y reaccionar ante comportamientos que puedan generar un daño a la integridad física, psíquica o moral de cualquier persona sin importar la edad, el sexo o la ocasión de los involucrados."
         },
         {
@@ -597,8 +593,8 @@
         {
           "type": "policy-quote",
           "label": "📖 Administración y gestión estratégica",
-          "source": "Manual de Cargos, Perfiles y Funciones por Competencias (DNAM, agosto 2020), ficha 2.2.16, competencia específica 21, p. 274 impresa (p. 282 del PDF).",
-          "text": "Es la capacidad de dirigir administrativa y financieramente la organización, llevando a cabo procesos de gestión para el desarrollo y cumplimiento de los objetivos pactados, así como la realización de informes de gestión que apoyan la toma de decisiones y el fortalecimiento de la misma."
+          "source": "Manual de cargos – Comisionado Regional de Programa de Jóvenes (CNC-028-1), competencia 21, p. 11.",
+          "text": "Es la capacidad de dirigir administrativa y financieramente [la] organización, llevando a cabo procesos de gestión para el desarrollo y cumplimiento de los objetivos pactados, así como la realización de informes de gestión que apoyan la toma de decisiones y el fortalecimiento de la misma."
         },
         {
           "type": "paragraph",
@@ -684,7 +680,7 @@
         },
         {
           "type": "info-box",
-          "text": "📌 <strong>Un nombre que no cuadra, y no es culpa tuya.</strong> La ficha del Comisionado Regional dice que responde a un <em>«Comisionado Nacional de Programa de Jóvenes»</em>; la ficha nacional del mismo <em>Manual</em> se titula <strong>Director Nacional</strong> de Programa de Jóvenes. El <em>Reglamento Nacional</em> de 2026 distingue los dos cargos: el <strong>Director o Directora Nacional</strong> y la <strong>Comisionada o Comisionado Nacional</strong>, que es <em>«Responsable de coordinar, acompañar y supervisar la aplicación del Programa de Jóvenes [en] su respectiva rama o asunto»</em>. ¿A quién le respondes, entonces? Mira las fichas del otro lado: la del Director Nacional pone a los Comisionados Regionales de Programa de Jóvenes entre quienes le responden, y las de los comisionados nacionales de rama, también."
+          "text": "📌 <strong>¿A quién le respondes en la nación?</strong> Tu ficha solo nombra al Consejo Scout Regional y al Jefe Scout Regional. Pero la ficha del <strong>Director Nacional</strong> de Programa de Jóvenes, y las de los comisionados nacionales de rama, te ponen entre quienes les responden: las fichas no lo dicen igual, y aquí te contamos las dos. El <em>Reglamento Nacional</em> de 2026 distingue los dos cargos nacionales: el <strong>Director o Directora Nacional</strong> y la <strong>Comisionada o Comisionado Nacional</strong>, que es <em>«Responsable de coordinar, acompañar y supervisar la aplicación del Programa de Jóvenes [en] su respectiva rama o asunto»</em>."
         },
         {
           "type": "heading",
@@ -741,14 +737,14 @@
             "evidencia": "Los jóvenes tienen sus propios cargos de representación —el Consejero Juvenil, la Red de Jóvenes—, que son los Cursos 19 y 20."
           },
           {
-            "text": "Un comisionado de tu equipo duda a quién respondes en la nación: tu ficha dice «Comisionado Nacional de Programa de Jóvenes», un cargo que el Manual titula distinto. Según la lección, ¿qué fichas del otro lado lo aclaran?",
+            "text": "Liliana va a planear con su comisión una campaña regional para que crezcan las unidades. Según lo que la lección cuenta de la ficha nacional, ¿con qué área coordina la Dirección Nacional el crecimiento?",
             "options": [
-              "La del Director Nacional y la del Jefe Scout Nacional, que ponen a los regionales entre quienes les responden.",
-              "La del Jefe Scout Nacional y la del Consejo Scout Nacional, que ponen a los regionales entre quienes les responden.",
-              "La del Director Nacional y las de los comisionados nacionales de rama, que ponen a los regionales entre quienes les responden."
+              "Con Adultos en el Movimiento, y por eso Liliana conversa con quien lleva esa área antes de planear.",
+              "Con Comunicaciones, y por eso Liliana conversa con quien lleva esa área antes de planear.",
+              "Con Desarrollo Institucional, y por eso Liliana conversa con quien lleva esa área antes de planear."
             ],
             "correctIndex": 2,
-            "evidencia": "Mira las fichas del otro lado: la del Director Nacional pone a los Comisionados Regionales de Programa de Jóvenes entre quienes le responden, y las de los comisionados nacionales de rama, también."
+            "evidencia": "La ficha nacional le pide a la Dirección participar con Adultos en el Movimiento en la formación de adultos, y coordinar con Desarrollo Institucional el crecimiento y las actividades."
           }
         ]
       }

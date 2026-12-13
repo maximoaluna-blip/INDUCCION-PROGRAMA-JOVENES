@@ -11,7 +11,9 @@ Es el **primer curso por cargo**. Los Niveles 1 y 2 le enseñaron al adulto **qu
 
 ## 0. La situación de fuentes
 
-**Fuente angular:** ***Manual de Cargos, Perfiles y Funciones por Competencias*** (DNAM, **agosto 2020**, 784 pp.), fichas **2.1.12 Jefe de Manada** (pp. 92–99 del PDF / 84–91 impresas), **2.1.14 Jefe de Tropa**, **2.1.16 Jefe de Comunidad** y **2.1.18 Jefe de Clan**; y **2.1.13 Subjefe de Manada** (pp. 100–101) como contraste.
+> **Actualización 2026-12-13 (cotejo de la biblioteca, hallazgos PJ-01 a PJ-05):** el Manual de 2020 fue **retirado** y reemplazado por fichas por cargo **CNC-028-1** (`DOCUMENTOS BASE/SCOUTS/ADULTOS EN EL MOVIMIENTO/MANUAL DE CARGOS 2026/`). Cambia: (1) **ya hay ficha «Jefe de Familia»** —mismas seis funciones, mayor de 22 años, competencia propia «Desarrollo infantil» (p. 8)— y ficha «Subjefe de Familia»; los puntos 2 y 4 de abajo quedan superados; (2) las fichas de **Manada, Tropa, Comunidad y Clan tienen los mismos requisitos** palabra por palabra (p. 1); (3) la misión se cita de «Manual de cargos – Jefe de Manada (CNC-028-1), p. 1»; (4) la ficha del Jefe de Tropa tiene **10 páginas**; (5) las citas de la ficha del Jefe de Grupo se ajustaron a su letra nueva (pp. 2 y 4). El JSON (`contentVersion` 2026-12-13) manda; el detalle está en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
+**Fuente angular (hasta el 13-dic-2026):** ***Manual de Cargos, Perfiles y Funciones por Competencias*** (DNAM, **agosto 2020**, 784 pp.), fichas **2.1.12 Jefe de Manada** (pp. 92–99 del PDF / 84–91 impresas), **2.1.14 Jefe de Tropa**, **2.1.16 Jefe de Comunidad** y **2.1.18 Jefe de Clan**; y **2.1.13 Subjefe de Manada** (pp. 100–101) como contraste.
 
 **Vigencia comprobada el 27-sep-2026 contra la biblioteca** (`scout.org.co/biblioteca/dnam/manual-cargos-perfiles-funciones-por-competencias` → `biblioteca.cdnscout.org/053_0_Manual_de_cargos_y_perfiles_aaeac6e23e.pdf`, 7,6 MB):
 - La copia de `DOCUMENTOS BASE/Información para CRAM/…/Documentos Oficiales PNAM 2022/4-Manual de cargos y perfiles.pdf` es **idéntica byte a byte** (sha256 `8e60788a…`).

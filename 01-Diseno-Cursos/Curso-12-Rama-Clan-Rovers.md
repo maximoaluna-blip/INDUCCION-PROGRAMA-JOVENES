@@ -1,5 +1,7 @@
 # Diseño del Curso 12 — 🏔️ Rama Rovers (Clan)
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca, Clan-01 a 05):** el cuaderno *PARCE* (DNPJ 2026) entra como fuente de apoyo. En el JSON (que manda): nota tras la Promesa alternativa («ayudar… cumplir» en el PARCE; **en consulta**, la cita de la Guía no cambia); la tarjeta RP cuenta las dos lecturas del 50% (por área en el PARCE, «sobre la totalidad» en la Guía §8.7.2; **en consulta**); la meta de la L7 la piden la Guía y el PARCE; la idea central ya no dice que el dirigente «firma» el PARCE, sino que deja sus aportes y preguntas; la horquilla la prepara el propio Rover, y el acompañante lo elige él. Detalle en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 **Línea:** Programa de Jóvenes · **Nivel:** 2 (Profundización por rama y práctica pedagógica) · **Posición:** quinto y último curso de rama. Con él se cierran las cinco ramas.
 
 > La sección de **Jóvenes Adultos: 18 a 20 años**. La **Rama** es Rovers y la **Unidad** es el **Clan**. Es la única rama cuyos protagonistas son mayores de edad — y eso cambia todo lo demás.

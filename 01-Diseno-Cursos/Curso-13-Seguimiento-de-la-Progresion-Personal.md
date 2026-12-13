@@ -1,5 +1,7 @@
 # Diseño del Curso 13 — 🛠️ Seguimiento de la Progresión Personal
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca: Familia-01/02, Manada-03/05, Tropa-04, Comunidad-07, Clan-06/07):** la DNPJ publicó en 2026 un cuaderno del protagonista por rama (*Mi Libro de Huellas*, *Mi Diario de Caza*, *Diario de Exploración*, *Cartografía Nómada*, *PARCE*). El JSON (manda sobre este diseño) ahora: nombra el Libro de Huellas en la L9 y en el kit de Familia de la L4; dice en las cajas de rama de la L3, L7 y L8 que el dirigente lleva el registro de seguimiento pero el niño tiene su cuaderno; nombra el Diario de Ruta de Comunidad; da el Libro de Oro de patrulla como símbolo del Diario de Exploración (sin el Guardián de Leyenda); da los nombres del ciclo de Kolb en el PARCE (Hechos, Sentimientos, Hallazgos, Futuro); cuenta los niveles de Manada como Descubro · Aprendo · Demuestro; y remite también al cuaderno PARCE para las fases del Clan. Detalle en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 > **Quizzes reescritos el 13/12/2026 (ADR-162, regla ciega con Haiku; contentVersion 2026-12-13).** Las preguntas de este diseño pueden no coincidir con las publicadas: **vale el JSON** (`05-Generador-Cursos/borradores/`, ADR-073). Registro: `docs/mediciones/2026-12-13-reescritura-haiku/` en la raíz.
 
 > **Línea:** Programa de Jóvenes · **Nivel 2** · Curso **13** de 25

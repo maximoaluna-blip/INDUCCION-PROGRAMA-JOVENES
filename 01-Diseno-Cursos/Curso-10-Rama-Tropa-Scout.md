@@ -1,5 +1,7 @@
 # Diseño del Curso 10 — ⚜️ Rama Scouts (Tropa)
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca, Tropa-01 a 03):** el *Diario de Exploración* (DNPJ 2026) no coincide con la Guía en tres puntos, y el JSON (que manda) cuenta los dos sin elegir: quién se sienta en la Corte de Honor (L1; la pregunta 2 del quiz ya no depende de eso), el tamaño de la patrulla (6 a 8 en la Guía, desde 4 en el Diario; L3) y la redacción de la Ley (L2). **En consulta.** Detalle en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 **Línea:** Programa de Jóvenes · **Nivel:** 2 (Profundización por rama y práctica pedagógica) · **Posición:** tercer curso de rama construido, después de Manada (8) y Familia (9).
 
 > La rama de la adolescencia temprana: **11 a 14 años**. Se llama **Rama Scouts**; su unidad es la **Tropa**.

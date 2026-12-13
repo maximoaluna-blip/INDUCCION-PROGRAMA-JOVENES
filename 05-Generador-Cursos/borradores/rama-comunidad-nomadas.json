@@ -3,7 +3,7 @@
   "title": "Rama Nómadas Scout (Comunidad)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El curso de rama para quienes acompañan la adolescencia tardía. Vas a reencontrarte con Andrés, que a los catorce y medio empieza su Etapa de Transición desde la Tropa, y a entender el cambio que define esta rama: en la Comunidad las decisiones de los jóvenes salen de la unidad y aterrizan en el territorio.",
-  "contentVersion": "2026-12-08",
+  "contentVersion": "2026-12-13",
   "icon": "🧗",
   "duration": "70 minutos",
   "level": 2,
@@ -884,7 +884,7 @@
           "ordered": true,
           "items": [
             "<strong>Nómada Caminante de los Bosques</strong> — 3 áreas en Exploración y 1 en Aplicación. Sí, suma cuatro y no seis: así lo trae la Guía, en el texto y en su tabla. Cierra los primeros acercamientos y el planteamiento inicial del proyecto de vida.",
-            "<strong>Nómada Pionero de la Montaña</strong> — 3 áreas en Exploración y 3 en Aplicación. Ya no solo descubre: aplica en la mitad de las áreas.",
+            "<strong>Nómada Pionero de la Montaña</strong> — según tu Guía, 3 áreas en Exploración y 3 en Aplicación; el cuaderno del joven (<em>Cartografía Nómada</em>) dice 4 Rumbos en Exploración y 2 en Aplicación. Si un Nómada te muestra su cuaderno, no es un error suyo: es una diferencia entre los dos documentos. Ya no solo descubre: empieza a aplicar.",
             "<strong>Nómada Visionario de los Ríos</strong> — 3 áreas en Aplicación y 3 en Profundización. Proyecta, diseña y ejecuta; aparece la mirada vocacional.",
             "<strong>Nómada Líder del Sol</strong> — las 6 áreas en Profundización. Es la fase máxima y el perfil de egreso completo de la rama."
           ]
@@ -908,7 +908,7 @@
         },
         {
           "type": "info-box",
-          "text": "🧰 <strong>Las cinco herramientas de la rama.</strong> <em>Cartografía Nómada</em> (el <strong>Plan de Progresión Personal</strong> de cada joven) · <em>Carta de Navegación</em> (la memoria de la Comunidad, a cargo del Navegante) · <em>Hoja de Travesía</em> (planear y evaluar una actividad) · <em>Atlas de Travesías</em> (planear y evaluar el ciclo completo) · <em>Diario de Ruta</em> (seguimiento de las competencias educativas, individual y colectivo; digital o físico). La quinta no aparece en el índice de la Guía, pero sí en su capítulo 12."
+          "text": "🧰 <strong>Las cinco herramientas de la rama.</strong> <em>Cartografía Nómada</em> (el <strong>Plan de Progresión Personal</strong> de cada joven) · <em>Carta de Navegación</em> (la memoria de la Comunidad, a cargo del Navegante) · <em>Hoja de Travesía</em> (planear y evaluar una actividad) · <em>Atlas de Travesías</em> (planear y evaluar el ciclo completo) · <em>Diario de Ruta</em> (seguimiento de las competencias educativas, individual y colectivo; digital o físico). La quinta no aparece en el índice de la Guía, pero sí en su capítulo 12. La <em>Hoja de Travesía</em> y el <em>Diario de Ruta</em> ya vienen como capítulos dentro de la <em>Cartografía Nómada</em> de cada joven; el <em>Atlas de Travesías</em> y la <em>Carta de Navegación</em> son de toda la Comunidad."
         }
       ],
       "reflection": {
@@ -929,20 +929,20 @@
             "evidencia": "Se especializa y lidera; es la fase vocacional. Tú ENLAZAS: lo conectas con mentores, instituciones, redes y experiencias fuera del Movimiento."
           },
           {
-            "text": "Daniel te muestra sus insignias de Rumbo: tres en amarillo mostaza y tres en mandarina cálido. Te pregunta en qué fase está y qué sigue.",
+            "text": "Daniel te muestra sus insignias de Rumbo: tres en mandarina cálido y tres en rojo coral. Te pregunta en qué fase está y qué sigue.",
             "options": [
-              "Que ya es Caminante de los Bosques, y lo que sigue es Pionero de la Montaña: 3 en Aplicación y 3 en Profundización.",
-              "Que ya es Pionero de la Montaña, y lo que sigue es Visionario de los Ríos: 3 en Aplicación y 3 en Profundización.",
-              "Que ya es Visionario de los Ríos, y lo que sigue es Líder del Sol: las 6 áreas de crecimiento en Profundización."
+              "Que ya es Pionero de la Montaña, y lo que sigue es Visionario de los Ríos.",
+              "Que ya es Visionario de los Ríos, y lo que sigue es Líder del Sol.",
+              "Que ya es Caminante de los Bosques, y lo que sigue es Pionero de la Montaña."
             ],
             "correctIndex": 1,
-            "evidencia": "Nómada Pionero de la Montaña — 3 áreas en Exploración y 3 en Aplicación."
+            "evidencia": "Nómada Visionario de los Ríos — 3 áreas en Aplicación y 3 en Profundización."
           },
           {
             "text": "Lucía alcanzó Aplicación en Creatividad a mitad del ciclo. Un dirigente propone guardarle la insignia para el campamento de Grupo de diciembre, «para que tenga público». ¿Qué le dices?",
             "options": [
               "Que sí conviene esperar: debe entregarse en una ceremonia de Grupo, firmada por el Jefe de Grupo y el Jefe de Unidad.",
-              "Que sí conviene esperar: debe entregarse en una ceremonia de Grupo, firmada por la Comisión Nacional de Nómadas Scout.",
+              "Que sí conviene esperar: debe entregarse en una ceremonia de Grupo, firmada por la Comisión Nacional de la rama.",
               "Que no hace falta esperar: puede entregarse en una ceremonia de Equipo, firmada por el Jefe de Grupo y el Jefe de Unidad."
             ],
             "correctIndex": 2,
@@ -991,7 +991,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Entre seis y tres meses antes de cumplir 18, el Nómada entra en su Etapa de Transición, que termina un día antes de los dieciocho. Al comenzarla recibe la insignia de <strong>Ciudadano Scout</strong>. El proceso tiene tres pasos:"
+          "text": "Entre seis y tres meses antes de cumplir 18, el Nómada entra en su Etapa de Transición, que termina un día antes de los dieciocho. Al comenzarla, el Nómada pide —y recibe— la insignia de <strong>Ciudadano Scout</strong>: tu Guía dice que la recibe, y su <em>Cartografía Nómada</em> le dice que puede solicitarla a sus Dirigentes. El proceso tiene tres pasos, y el cuaderno recomienda que cada uno dure entre uno y dos meses:"
         },
         {
           "type": "list",
@@ -1004,11 +1004,11 @@
         },
         {
           "type": "info-box",
-          "text": "📜 <strong>La distinción Ciudadano Scout no es la insignia del comienzo.</strong> Se llaman igual, pero la insignia abre la transición y la distinción la cierra: al terminar se entrega por <strong>resolución oficial de la Comisión Nacional de Nómadas Scout</strong>, con un pin que solicita su Dirigente de Comunidad. Ese trámite es tuyo: si no lo pides, no llega. Y una regla dura: ningún integrante de la rama puede ser mayor de edad."
+          "text": "📜 <strong>La distinción Ciudadano Scout no es la insignia del comienzo.</strong> Se llaman igual, pero la insignia abre la transición y la distinción la cierra: al terminar se entrega por <strong>resolución oficial de la Comisión Nacional</strong> de la rama (tu Guía la llama «de Nómadas Scout»; la <em>Cartografía Nómada</em>, «para Nómadas Scout»), con un pin que solicita su Dirigente de Comunidad. Ese trámite es tuyo: si no lo pides, no llega. Y una regla dura: ningún integrante de la rama puede ser mayor de edad."
         },
         {
           "type": "info-box",
-          "text": "🛶 <strong>Y al otro lado de la orilla.</strong> Qué es un Clan, qué significa la canoa y cómo funciona la progresión de un Rover —que allá se llama <strong>PARCE</strong>— lo enseña el <strong>Curso 12 (Rama Rovers · Clan)</strong>, ya disponible. Lo que no espera al curso: pídele al Jefe de Clan de tu Grupo que venga a una reunión de tu Comunidad antes de que tu primer Nómada cumpla los dieciocho. El Asentamiento se hace con gente, no con folletos."
+          "text": "🛶 <strong>Y al otro lado de la orilla.</strong> Qué es un Clan, qué significa la canoa y cómo funciona la progresión de un Rover —que allá se llama <strong>PARCE</strong>— lo enseña el <strong>Curso 12 (Rama Rovers · Clan)</strong>, ya disponible. Lo que no espera al curso: pídele al Jefe de Clan de tu Grupo que venga a una reunión de tu Comunidad antes de que tu primer Nómada cumpla los dieciocho. El Asentamiento se hace con gente, no con folletos. Un detalle: en la <em>Cartografía Nómada</em>, el recuadro del Asentamiento repite el texto del Legado (evaluar los Rumbos y dejar una creación propia), mientras tu Guía lo describe como el acercamiento al Clan; si tu Nómada te lo pregunta, mírenlo juntos en los dos textos."
         },
         {
           "type": "heading",
@@ -1061,14 +1061,14 @@
             "evidencia": "Al momento de comenzar su Etapa de Transición se le debe entregar al protagonista su insignia de Viajero del Territorio"
           },
           {
-            "text": "Sebastián cumple 18 en cinco meses, ya recibió su insignia de Ciudadano Scout y está en el paso del Asentamiento. ¿Qué le toca hacer en ese paso?",
+            "text": "Sebastián cumple 18 en dos meses y está en el último de los tres pasos de su transición, la Ciudadanía. ¿Qué le toca hacer en ese paso?",
             "options": [
               "Acercarse al Clan de Rovers y a la canoa como símbolo, y preguntarse qué es ser un Rover.",
               "Autoevaluarse en sus áreas de crecimiento y dejarle a su Comunidad una creación propia.",
               "Escoger por su cuenta en qué rama participa, tras haber vivido actividades con el Clan."
             ],
-            "correctIndex": 0,
-            "evidencia": "Asentamiento — se acerca al Clan de Rovers y a la canoa como símbolo."
+            "correctIndex": 2,
+            "evidencia": "Ciudadanía — ya participó de actividades con el Clan; ahora escoge autónomamente en qué rama participa durante este paso."
           },
           {
             "text": "Al final de la reunión, Martín, de 16 años, te pide una conversación personal sobre un problema que tiene con su Equipo. ¿Cómo la organizas?",

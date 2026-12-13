@@ -3,7 +3,7 @@
   "title": "Red de Jóvenes: coordinar y comunicar",
   "subtitle": "Lo que los Rovers hacen juntos, y quién lo sostiene",
   "description": "El último del Nivel 3. Para los Rovers que coordinan, comunican o asesoran un eje en la Red de Jóvenes —en su región o en la nación—, para quienes se postulan y para los comisionados Rover que los acompañan. Qué es la Red, cuánto dura cada cargo, cómo se prepara una Asamblea Rover, cómo se coordina sin hacerlo todo, cómo se comunica y cómo se deja la Red lista para el relevo.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-13",
   "icon": "🕸️",
   "duration": "50 minutos",
   "level": 3,
@@ -173,6 +173,10 @@
         {
           "type": "paragraph",
           "text": "Fíjate en la cuenta: en la región te pueden elegir hasta los 21 años y 2 meses, para un periodo de un año; en la nación, hasta los 20 años y 2 meses, para uno de dos. Si te eligen en el tope, en los dos casos terminas el periodo a los 22 años y 2 meses: las dos cuentas terminan a la misma edad, y por eso no es un error. Pero ojo con el Clan: su Guía pone la Partida Rover a más tardar a los 21 años y 2 meses, como viste en el Curso 12, antes de que termine ese periodo. Si te postulas cerca del tope, háblalo antes con tu dirigente y con la Comisión Rover."
+        },
+        {
+          "type": "info-box",
+          "text": "🔧 <strong>Ojo: la Red está en proceso de reforma.</strong> En 2026 se conformó un <strong>Comité de Reforma de la Red de Jóvenes</strong>, y su propuesta (abrir la Red a los Nómadas Scout, cambiar los cargos y la asamblea) <strong>todavía no es norma</strong>. Mientras no se apruebe, vale lo que te enseña este curso."
         },
         {
           "type": "paragraph",

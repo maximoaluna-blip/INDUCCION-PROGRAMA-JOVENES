@@ -1,5 +1,7 @@
 # Diseño del Curso 8 — 🐺 Rama Lobatos (Manada)
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca, Manada-01 y 02):** en la L5 el nivel más alto se nombra con los dos rótulos (Profundización en la Guía, Demuestro en *Mi Diario de Caza*) y Plenitud de la Selva se atribuye a la Guía (el Diario no la menciona): **contradicciones en consulta**. La pregunta 2 del quiz de la L5 se rehízo para que no dependa de esos nombres. El JSON manda; detalle en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 > **Quizzes reescritos el 13/12/2026 (ADR-162, regla ciega con Haiku; contentVersion 2026-12-13).** Las preguntas de este diseño pueden no coincidir con las publicadas: **vale el JSON** (`05-Generador-Cursos/borradores/`, ADR-073). Registro: `docs/mediciones/2026-12-13-reescritura-haiku/` en la raíz.
 
 **Línea:** Programa de Jóvenes · **Nivel:** 2 (Profundización por rama y práctica pedagógica) · **Posición:** Curso 8 de 8 del Nivel 2 (7–14), primero en construirse.

@@ -481,7 +481,7 @@
         },
         {
           "type": "info-box",
-          "text": "En palabras simples: cada vez que Andrés supera un reto en una de las seis Sendas —no necesariamente al mismo ritmo en todas— avanza en su territorio de la selva. La insignia máxima de la rama se llama Plenitud de la Selva. Cuando un lobato llega al nivel de Profundización —el más alto de los tres niveles de cada área— en las seis áreas, alcanza además la fase máxima: Lobo Cazador de la Selva."
+          "text": "En palabras simples: cada vez que Andrés supera un reto en una de las seis Sendas —no necesariamente al mismo ritmo en todas— avanza en su territorio de la selva. Cuando un lobato llega al nivel más alto en las seis Sendas (la Guía del dirigente lo llama Profundización; en el Diario de Caza del lobato se llama Demuestro), alcanza la fase máxima: Lobo Cazador de la Selva. Según la Guía del dirigente, además, la insignia máxima de la rama se llama Plenitud de la Selva (el Diario de Caza del lobato no la menciona)."
         },
         {
           "type": "info-box",
@@ -506,14 +506,14 @@
             "evidencia": "Sociabilidad: - Senda de la unidad; Espiritualidad - Senda del eco del bosque."
           },
           {
-            "text": "La mamá de Andrés confunde la insignia máxima de la rama con la fase máxima. Te pregunta por la fase máxima: cómo se llama y cuándo se alcanza. Según la lección, ¿qué le explicas?",
+            "text": "La mamá de Andrés te pregunta por la fase máxima de la Manada: cuándo la alcanza su hijo. Según la lección, ¿qué le explicas?",
             "options": [
-              "Es Plenitud de la Selva: llega cuando alcanza Profundización en las seis áreas.",
-              "Es Lobo Cazador de la Selva: llega cuando alcanza Profundización en las seis áreas.",
-              "Es Plenitud de la Selva: llega cuando alcanza Profundización en tres de las seis áreas."
+              "Llega a Lobo Cazador de la Selva cuando alcanza el nivel más alto en tres de las seis Sendas.",
+              "Llega a Lobo Cazador de la Selva cuando alcanza el nivel más alto en las seis Sendas.",
+              "Llega a Lobo Cazador de la Selva cuando alcanza el nivel más alto en cuatro de las seis Sendas."
             ],
             "correctIndex": 1,
-            "evidencia": "Cuando un lobato llega al nivel de Profundización —el más alto de los tres niveles de cada área— en las seis áreas, alcanza además la fase máxima: Lobo Cazador de la Selva."
+            "evidencia": "Cuando un lobato llega al nivel más alto en las seis Sendas (la Guía del dirigente lo llama Profundización; en el Diario de Caza del lobato se llama Demuestro), alcanza la fase máxima: Lobo Cazador de la Selva."
           },
           {
             "text": "Para el sábado de la caminata por el parque se anuncia lluvia suave, sin tormenta ni alerta. Un dirigente duda si salir y pregunta qué ganan los lobatos afuera. Según la lección, ¿qué le dices?",

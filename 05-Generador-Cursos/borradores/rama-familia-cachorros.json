@@ -3,7 +3,7 @@
   "title": "Rama Cachorros (Familia)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El curso de rama para quienes acompañan la primera infancia. En ~60 minutos vas a acompañar a Salomé, que llega al Cubil a los 5 años, y a entender por qué a esa edad el juego no es el envoltorio del Método Scout: es el Método funcionando a plena potencia.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-13",
   "icon": "🐻",
   "duration": "60 minutos",
   "level": 2,
@@ -765,8 +765,12 @@
           "text": "<strong>Dentellada de Agua:</strong> El agua en la selva representa movimiento, fluidez y vida. Esta dentellada simboliza el cuidado del cuerpo, el desarrollo motor y la energía vital del Cachorro. Es aprender a moverse con seguridad y a reconocer la funcionalidad de su cuerpo.<br><br><strong>Dentellada de Tierra:</strong> La tierra es donde se siembra y se construye. Esta dentellada simboliza la exploración, la imaginación y el descubrimiento del entorno. Aquí el Cachorro aprende a observar, crear y comprender el mundo que lo rodea.<br><br><strong>Dentellada de Fuego:</strong> El fuego representa fuerza interior, valentía y decisión. Esta dentellada simboliza el desarrollo del carácter, el respeto por las normas, la justicia y la capacidad de elegir hacer el bien.<br><br><strong>Dentellada de Felicidad:</strong> La felicidad es el espíritu alegre del Cachorro (“Siempre alegres”). Representa los vínculos, la empatía, la capacidad de compartir y convivir. Es la dentellada que fortalece la razón de ser de la Familia.<br><br><strong>Dentellada de Aire:</strong> El aire en la selva es lo invisible pero esencial. Simboliza la gratitud, el respeto por la vida y la conexión con la naturaleza y lo trascendente. Es la dimensión que invita al asombro y al cuidado del entorno."
         },
         {
+          "type": "paragraph",
+          "text": "El <em>Mi Libro de Huellas</em> que tiene el Cachorro lo cuenta con otras palabras: el fuego como luz, calor y orientación; la felicidad como amistad, afecto y convivencia; el aire como libertad, inspiración y conexión. El agua y la tierra se describen igual en los dos. Las palabras cambian, pero cada Dentellada sigue nombrando la misma dimensión."
+        },
+        {
           "type": "info-box",
-          "text": "<strong>Y sí, son insignias.</strong> La Guía dice que <em>\"la insignia de cada dentellada se entrega en el momento en que el Cachorro demuestra el nivel Expresa en la dimensión correspondiente\"</em>, y <strong>recomienda</strong> entregarlas <strong>de a una</strong>, sin acumular varias para el mismo día, <em>\"con el fin de resaltar el logro personal\"</em> (§8.6, p. 58 del PDF). Lo que descarta es la carrera: <em>\"no es un sistema de requisitos acumulativos, sino un proceso gradual\"</em> (p. 56 del PDF). Cómo llevar el registro de todo esto lo verás en el Curso 13, <em>Seguimiento de la Progresión Personal</em>."
+          "text": "<strong>Y sí, son insignias.</strong> La Guía dice que <em>\"la insignia de cada dentellada se entrega en el momento en que el Cachorro demuestra el nivel Expresa en la dimensión correspondiente\"</em>, y <strong>recomienda</strong> entregarlas <strong>de a una</strong>, sin acumular varias para el mismo día, <em>\"con el fin de resaltar el logro personal\"</em> (§8.6, p. 58 del PDF). Lo que descarta es la carrera: <em>\"no es un sistema de requisitos acumulativos, sino un proceso gradual\"</em> (p. 56 del PDF). Cada Cachorro lleva su <em>Mi Libro de Huellas</em>: ahí tú marcas cada Dentellada y cada especialidad, y él la colorea con su familia. Cómo llevar tu propio registro lo verás en el Curso 13, <em>Seguimiento de la Progresión Personal</em>."
         },
         {
           "type": "heading",
@@ -918,7 +922,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Lo que sí te conviene saber desde hoy es que <strong>la ruta existe y tiene nombre</strong>: el botón <strong>\"Me Pongo A Salvo del Peligro\"</strong>, virtual en scout.org.co y en los códigos QR que se ubican en los sitios de reunión. Y si necesitas orientación, el correo <strong>asalvodelpeligro@scout.org.co</strong> (§11.5, p. 77 del PDF). Saber dónde está no te convierte en investigador: te evita improvisar el día que haga falta. Para salidas con transporte o pernocta, el Curso 25, <em>A Salvo del Peligro aplicado al Programa</em>, tiene el protocolo completo."
+          "text": "Lo que sí te conviene saber desde hoy es que <strong>la ruta existe y tiene nombre</strong>: el botón <strong>\"Me Pongo A Salvo del Peligro\"</strong>, virtual en scout.org.co y en los códigos QR que se ubican en los sitios de reunión. Para orientación, tu Guía da el correo <strong>asalvodelpeligro@scout.org.co</strong> (§11.5, p. 77 del PDF); el <em>Mi Libro de Huellas</em> que reciben las familias nombra a la <strong>Coordinación Nacional de Gestión de Incidentes</strong>, que orienta a las personas afectadas y a sus familias, en <strong>incidentes@scout.org.co</strong>. Saber dónde está no te convierte en investigador: te evita improvisar el día que haga falta. Para salidas con transporte o pernocta, el Curso 25, <em>A Salvo del Peligro aplicado al Programa</em>, tiene el protocolo completo."
         },
         {
           "type": "heading",

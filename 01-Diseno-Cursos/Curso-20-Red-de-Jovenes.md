@@ -1,5 +1,7 @@
 # Diseño del Curso 20 — 🕸️ Red de Jóvenes: coordinar y comunicar
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca, PJ-12):** se sumó en la L2 un aviso de que la Red está en reforma (Comité de Reforma de la Red de Jóvenes, 2026; propuesta de la DNPJ que todavía no es norma). El contenido vigente no cambia; revisar el curso cuando se apruebe la reforma. Detalle en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 > **Línea:** Programa de Jóvenes · **Nivel 3** · Curso **20** de 25 — **el que cierra el Nivel 3**
 > **`courseId`:** `red-de-jovenes`
 > **Diseño pedagógico:** Claude Code, con autonomía de punta a punta otorgada por el dueño el 27-sep-2026 hasta cerrar el Nivel 3.

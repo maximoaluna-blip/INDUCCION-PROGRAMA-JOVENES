@@ -1,5 +1,7 @@
 # Diseño del Curso 18 — 🗺️ Comisionado de Programa de Jóvenes
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca, PJ-06 a PJ-10):** el Manual de 2020 se retiró; las fichas vigentes son las **CNC-028-1** por cargo. Cambios en el JSON (manda sobre este diseño): fuera la caja «Un nombre que no cuadra» de la L1 (ninguna ficha nueva dice «Comisionado Nacional de Programa de Jóvenes»); «Respondes» cuenta las dos versiones (tu ficha: Consejo y Jefe Scout Regional; las del Director Nacional y los comisionados nacionales de rama te ponen entre quienes les responden), **contradicción en consulta**; la caja de rama de la L2 ya dice que hay ficha de comisionado regional para Cachorros y cuenta la lista vieja de la ficha (Caminantes, Cultura, sin Cachorros); el programa específico nacional con ficha es Scouts por los ODS; competencias 10 y 21 citadas de la ficha CNC-028-1 (pp. 9-10 y 11, con «[la]»); la pregunta 3 de la L7 se rehízo sobre la coordinación con Desarrollo Institucional. Detalle: `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 > **Quizzes reescritos el 13/12/2026 (ADR-162, regla ciega con Haiku; contentVersion 2026-12-13).** Las preguntas de este diseño pueden no coincidir con las publicadas: **vale el JSON** (`05-Generador-Cursos/borradores/`, ADR-073). Registro: `docs/mediciones/2026-12-13-reescritura-haiku/` en la raíz.
 
 > **Línea:** Programa de Jóvenes · **Nivel 3** · Curso **18** de 25

@@ -1,5 +1,7 @@
 # Diseño del Curso 11 — 🧗 Rama Nómadas Scout (Comunidad)
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca, Comunidad-01 a 06):** la *Cartografía Nómada* (DNPJ 2026) difiere de la Guía en Pionero (4+2 frente a 3+3), en el recuadro del Asentamiento (repite el Legado), en el nombre de la Comisión Nacional («para» frente a «de») y en quién pide la insignia de Ciudadano Scout. El JSON (que manda) cuenta las dos versiones sin elegir, y las preguntas 2 de la L7 (Daniel, ahora Visionario de los Ríos) y 2 de la L8 (ahora el paso de Ciudadanía) se rehicieron para no depender de esos puntos. **En consulta.** También se dice que la Hoja de Travesía y el Diario de Ruta vienen dentro de la Cartografía. Detalle en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 **Línea:** Programa de Jóvenes · **Nivel:** 2 (Profundización por rama y práctica pedagógica) · **Posición:** cuarto curso de rama construido, después de Manada (8), Familia (9) y Tropa (10).
 
 > La rama de la adolescencia tardía: **15 a 17 años**. El Modelo de Aplicación distingue tres cosas que en el habla diaria se mezclan (p. 106): la **Sección** es el tramo etario (15 a 17), la **Rama** es su identidad educativa (**Nómadas Scout**) y la **Unidad** es el grupo concreto donde se vive el programa (**Comunidad**). El título del curso sigue al plan de línea, que la nombra «Rama Comunidad (Nómadas)»; dentro del curso la distinción se enseña bien.

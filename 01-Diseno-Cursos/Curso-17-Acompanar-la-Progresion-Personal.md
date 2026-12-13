@@ -1,5 +1,7 @@
 # Diseño del Curso 17 — 👣 Acompañar la Progresión Personal
 
+> **Actualización 2026-12-13 (cotejo de la biblioteca, PJ-11, Manada-04 y Manada-05):** el Manual de Cargos se cita como fichas por cargo (CNC-028-1; sigue sin cargo de «Asistente» en la unidad); en la caja «cuánto elige» de la L3, el lobato elige entre las cacerías que se le ofrecen o inventa la suya («Mi propia cacería», *Mi Diario de Caza*); en la caja de fases de la L4, Manada suma sus nombres de nivel: Descubro, Aprendo y Demuestro en el Diario, Exploración, Aplicación y Profundización en la Guía. El JSON manda; detalle en `docs/decisiones-2026-12/correcciones-PJ-ramas-2026-12-13.md` de la raíz.
+
 > **Quizzes reescritos el 13/12/2026 (ADR-162, regla ciega con Haiku; contentVersion 2026-12-13).** Las preguntas de este diseño pueden no coincidir con las publicadas: **vale el JSON** (`05-Generador-Cursos/borradores/`, ADR-073). Registro: `docs/mediciones/2026-12-13-reescritura-haiku/` en la raíz.
 
 > **Línea:** Programa de Jóvenes · **Nivel 3** · Curso **17** de 25
