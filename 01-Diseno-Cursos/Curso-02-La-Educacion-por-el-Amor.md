@@ -1,5 +1,7 @@
 # Diseño del Curso 2 — 💗 La Educación por el Amor
 
+> **Quizzes reescritos el 13/12/2026 (ADR-162, regla ciega con Haiku; contentVersion 2026-12-13).** Las preguntas de este diseño pueden no coincidir con las publicadas: **vale el JSON** (`05-Generador-Cursos/borradores/`, ADR-073). Registro: `docs/mediciones/2026-12-13-reescritura-haiku/` en la raíz.
+
 **Línea:** Programa de Jóvenes · **Nivel:** 1 (Fundamentación) · **Posición:** Curso 2 de 7 del Nivel 1.
 
 > Brújula ética del Programa. Antes de aprender el Método (Curso 5) o aterrizarlo a Colombia (Curso 6), el dirigente recibe el "porqué" que Baden-Powell le dio al Movimiento en 1922: educar por el amor, no por el temor. Sin este curso, todo el Método es técnica sin alma.

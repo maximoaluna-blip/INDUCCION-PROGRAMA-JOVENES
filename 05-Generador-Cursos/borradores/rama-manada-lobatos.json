@@ -3,7 +3,7 @@
   "title": "Rama Lobatos (Manada)",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El primer curso de rama del Nivel 2 de la Línea Programa de Jóvenes. En ~45 minutos vas a acompañar a Andrés, un lobato de 7 años, desde su llegada a la Manada hasta su Gran Salto hacia la Tropa: el marco simbólico de La Fantasía y su fondo motivador, El Libro de las Tierras Vírgenes, las seisenas sin jefes fijos, las seis Sendas de la progresión y tu rol como Viejo Lobo — facilitador, no jefe.",
-  "contentVersion": "2026-12-08",
+  "contentVersion": "2026-12-13",
   "icon": "🐺",
   "duration": "45 minutos",
   "level": 2,
@@ -130,22 +130,22 @@
           {
             "text": "Sofía, de 7 años, viene de la Familia de Cachorros de tu mismo Grupo y ya va a pasar a la Manada. Su mamá pregunta cómo será su llegada. ¿Qué le explicas?",
             "options": [
-              "Que primero vive la etapa de «Lobezno», y en la Ceremonia de Paso el Jefe de Grupo la presenta a Akela.",
-              "Que primero vive la etapa de «Lobezno», y en la Ceremonia de Paso su dirigente de Familia la presenta a Akela.",
-              "Que no vive la etapa de «Lobezno»: en la Ceremonia de Paso, el Jefe de Grupo la presenta a Akela."
+              "Que no vive la etapa de «Lobezno»: en la Ceremonia de Paso, el Jefe de Grupo la presenta a Akela.",
+              "Que no vive la etapa de «Lobezno»: en la Ceremonia de Paso, su dirigente de Familia la presenta a Akela.",
+              "Que no vive la etapa de «Lobezno»: en la Ceremonia de Paso, un lobato de su seisena la presenta a Akela."
             ],
-            "correctIndex": 2,
+            "correctIndex": 0,
             "evidencia": "Hay una Ceremonia de Paso de Familia a Manada, en la que es presentado a Akela por el Jefe de Grupo y acogido afectuosamente en la Manada."
           },
           {
             "text": "Tomás, de 8 años, nunca fue Cachorro: es su primer contacto con el escultismo. Su papá pregunta cómo entra a la Manada. ¿Qué le explicas?",
             "options": [
-              "Que primero vive un tiempo como «Lobezno», y que ese tiempo se cierra con su Investidura.",
-              "Que primero vive su Ceremonia de Paso, y que después de un tiempo hace su Investidura.",
-              "Que primero hace su Investidura, y que después vive un tiempo como «Lobezno» en la Manada."
+              "Que primero vive la etapa de «Lobezno»: un tiempo para conocer la Manada y decidir, junto con su familia, si quiere pertenecer.",
+              "Que primero vive la etapa de «Lobezno»: un tiempo para conocer la Manada y decidir, junto con su seisena, si quiere pertenecer.",
+              "Que primero vive la etapa de «Lobezno»: un tiempo para conocer la Manada y decidir, por sí mismo, si quiere pertenecer."
             ],
-            "correctIndex": 0,
-            "evidencia": "Si llega de fuera y nunca fue Cachorro, vive primero la etapa de «Lobezno»"
+            "correctIndex": 2,
+            "evidencia": "Si llega de fuera y nunca fue Cachorro, vive primero la etapa de «Lobezno»: un tiempo para conocer la Manada, el juego, la Ley y la Promesa, y decidir por sí mismo si quiere pertenecer."
           },
           {
             "text": "Vas a recibir a tres lobatos nuevos y quieres que su primera reunión se parezca a la de Andrés, como la cuenta la lección. ¿Con qué la abres?",
@@ -268,24 +268,24 @@
             "evidencia": "que sea Bagheera, y no otro personaje, viene del libro; y la aventura de esa noche es el relato."
           },
           {
-            "text": "Mateo hizo su Promesa hace un mes. Hoy le mintió a su seisena y, preocupado, te pregunta si «perdió» su Promesa. Según la lección, ¿qué le dices?",
+            "text": "La mamá de Mateo pregunta si la Ley de la Manada dice algo sobre la vida en casa. Según la Ley que trae la lección, ¿qué le respondes?",
             "options": [
-              "Que no la perdió: la renueva en su próxima Ceremonia de Progresión, cuando vuelva a intentarlo.",
-              "Que no la perdió: la renueva ante Akela en la próxima reunión, con su seisena acompañándolo.",
-              "Que no la perdió: la renueva cada día que lo intenta, porque la Promesa no es un examen de una vez."
+              "Que uno de los siete puntos de la Ley dice: «El Lobato ayuda siempre en su casa».",
+              "Que uno de los siete puntos de la Ley dice: «El Lobato respeta siempre a su familia».",
+              "Que uno de los siete puntos de la Ley dice: «El Lobato comparte con su familia»."
             ],
             "correctIndex": 2,
-            "evidencia": "la Promesa no es un examen que el lobato pasa una vez. Es un compromiso de intentarlo cada día"
+            "evidencia": "El Lobato: 1. Escucha y respeta a los demás. 2. Dice siempre la verdad. 3. Es alegre y buen amigo. 4. Comparte con su familia."
           },
           {
             "text": "Quieres que la Manada viva jugando, sin discursos, que un lobato pasa a una nueva etapa. Según la lección, ¿con qué elemento de la Selva lo juegas?",
             "options": [
               "Con la Flor Roja, que en la Manada representa el crecimiento y el paso a nuevas etapas.",
-              "Con el Cubil, que en la Manada representa el crecimiento y el paso a nuevas etapas.",
-              "Con el Saludo del lobato, que en la Manada representa el crecimiento y el paso a nuevas etapas."
+              "Con el Libro de Oro, que en la Manada representa el crecimiento y el paso a nuevas etapas.",
+              "Con el Himno, que en la Manada representa el crecimiento y el paso a nuevas etapas."
             ],
             "correctIndex": 0,
-            "evidencia": "Además están la Flor Roja (el crecimiento y el paso a nuevas etapas), el Cubil (el espacio seguro de encuentro de la Manada) y el Saludo"
+            "evidencia": "Además están la Flor Roja (el crecimiento y el paso a nuevas etapas), el Cubil (el espacio seguro de encuentro de la Manada) y el Saludo (respeto y pertenencia entre lobatos)"
           }
         ]
       }
@@ -370,9 +370,9 @@
           {
             "text": "Un dirigente que se formó con una guía vieja quiere nombrar a Valeria seisenera fija, porque es la mayor y la que mejor conoce los juegos. Según la Guía de 2026 que cita la lección, ¿qué le dices?",
             "options": [
-              "Que ya no hay seisenero fijo: las funciones rotan según la actividad, los intereses o la progresión.",
-              "Que ya no hay seisenero fijo: las funciones rotan según la edad, de la mayor hacia el más pequeño.",
-              "Que el seisenero ya no es fijo: lo elige la seisena cada año, y el Viejo Lobo lo acompaña en eso."
+              "Que en la seisena no hay líderes fijos: las funciones rotan según la actividad, los intereses o la etapa de progresión.",
+              "Que en la seisena no hay líderes fijos: las funciones rotan según la actividad, los intereses o lo que vote la seisena.",
+              "Que en la seisena no hay líderes fijos: las funciones rotan según la actividad, los intereses o el turno que fije Akela."
             ],
             "correctIndex": 0,
             "evidencia": "Las funciones pueden rotar según la actividad, los intereses o la etapa de progresión."
@@ -380,12 +380,12 @@
           {
             "text": "Pasas por DURASLID el juego que preparaste para el sábado y ves que le faltan dos letras: no es Diversa ni del todo Incluyente. Según la lección, ¿qué haces?",
             "options": [
-              "No lo cancelas: lo juegas así y lo ajustas después, cuando veas cómo les fue a todos.",
-              "No lo cancelas: lo ajustas solo en la Incluyente, que es la única letra que no se negocia.",
-              "No lo cancelas: lo ajustas en esas dos letras antes del sábado, porque el filtro orienta."
+              "No lo cancelas: lo juegas así y lo evalúas con los lobatos en el Consejo de Roca, porque el filtro orienta.",
+              "No lo cancelas: lo vas ajustando con la seisena durante el juego, a medida que aparezcan las fallas.",
+              "No lo cancelas: lo ajustas en esas dos letras antes del sábado, porque el filtro no castiga, orienta."
             ],
             "correctIndex": 2,
-            "evidencia": "Si le faltan dos o tres, no la canceles — ajústala. El filtro no castiga, orienta."
+            "evidencia": "Antes de tu próxima reunión, pasa la actividad que planeaste por las ocho letras de DURASLID. Si le faltan dos o tres, no la canceles — ajústala."
           },
           {
             "text": "Una dirigente quiere que las seisenas compitan todo el año por puntos y no se mezclen nunca, «para que cada lobato sienta que su seisena es su casa». Según la lección, ¿qué le respondes?",
@@ -516,14 +516,14 @@
             "evidencia": "Cuando un lobato llega al nivel de Profundización —el más alto de los tres niveles de cada área— en las seis áreas, alcanza además la fase máxima: Lobo Cazador de la Selva."
           },
           {
-            "text": "Para el sábado de la caminata por el parque se anuncia lluvia suave, sin tormenta ni alerta. Un dirigente duda si salir. Según la lección, ¿qué le dices?",
+            "text": "Para el sábado de la caminata por el parque se anuncia lluvia suave, sin tormenta ni alerta. Un dirigente duda si salir y pregunta qué ganan los lobatos afuera. Según la lección, ¿qué le dices?",
             "options": [
-              "Que salgan con impermeable: no hace falta un día perfecto, y caminar bajo la lluvia deja lecciones que no se olvidan.",
-              "Que salgan con impermeable, pero sin esperar nada de la lluvia: es un fondo que se aguanta, no algo que les enseñe.",
-              "Que la cambien por el salón: con fotos y relatos, una buena explicación reemplaza lo que los lobatos viven afuera."
+              "Que salgan con impermeable: afuera aprenden exploración, paciencia, trabajo en equipo y conciencia ambiental, y eso no lo reemplaza el salón.",
+              "Que salgan con impermeable: afuera aprenden exploración, orientación, cuidado mutuo y conciencia ambiental, y eso no lo reemplaza el salón.",
+              "Que salgan con impermeable: afuera aprenden exploración, autocuidado, vida en grupo y conciencia ambiental, y eso no lo reemplaza el salón."
             ],
-            "correctIndex": 0,
-            "evidencia": "Y no hace falta un día perfecto: un lobato que ha caminado bajo la lluvia o ayudado a un compañero cansado vive lecciones que difícilmente olvida."
+            "correctIndex": 2,
+            "evidencia": "La naturaleza enseña exploración, autocuidado, vida en grupo y conciencia ambiental — habilidades que ninguna explicación en salón reemplaza."
           }
         ]
       }
@@ -598,23 +598,23 @@
             "evidencia": "El espacio formal donde esto ocurre es el Consejo de Roca: allí los lobatos comparten opiniones, proponen actividades y evalúan lo vivido"
           },
           {
-            "text": "En pleno juego, un lobato le pega una y otra vez a un compañero de su seisena. Según lo que la lección llama firmeza con ternura, ¿qué hace el Viejo Lobo?",
+            "text": "En pleno juego, un lobato le pega una y otra vez a un compañero. El Viejo Lobo detiene el juego, protege al compañero, le recuerda con calma una norma que la Manada ya conoce y aplica una consecuencia coherente, sin gritos. Según la lección, ¿cómo llama la Guía a esa manera de actuar?",
             "options": [
-              "Detiene el juego, protege al compañero, le recuerda con calma una norma clara que la Manada ya conoce y aplica una consecuencia coherente.",
-              "Detiene el juego, protege al compañero y le pide con calma que se disculpe, sin nombrarle la norma para que no lo sienta como un regaño.",
-              "Detiene el juego, protege al compañero, le recuerda con calma una norma clara que la Manada ya conoce y no aplica consecuencia, por calidez."
+              "La llama «firmeza con ternura»: límites claros, sostenidos con calidez.",
+              "La llama «disciplina con cariño»: límites claros, sostenidos con calidez.",
+              "La llama «autoridad serena»: límites claros, sostenidos con calidez."
             ],
             "correctIndex": 0,
-            "evidencia": "sin gritos, sin humillaciones ni comparaciones, pero tampoco sin estructura — normas claras y conocidas, y consecuencias coherentes."
+            "evidencia": "La Guía habla de firmeza con ternura: límites claros, sostenidos con calidez: sin gritos, sin humillaciones ni comparaciones"
           },
           {
             "text": "Un Viejo Lobo quiere vivir el Involucramiento Comunitario y propone que los lobatos asuman las responsabilidades de los adultos de la Manada. Según la lección, ¿qué le dices?",
             "options": [
-              "Que lo ajuste: según la lección, sí asumen responsabilidades de adultos, siempre que un Viejo Lobo los acompañe al decidir.",
-              "Que lo ajuste: según la lección, solo opinan en sus reuniones, y las decisiones de la Manada quedan en manos de los adultos.",
-              "Que lo ajuste: según la lección, no asumen responsabilidades de adultos, sino que opinan, deciden y actúan según su edad."
+              "Que lo ajuste: no asumen responsabilidades de adultos, sino que tienen oportunidades reales de opinar, decidir y actuar según su edad.",
+              "Que lo ajuste: no asumen responsabilidades de adultos, sino que tienen oportunidades reales de opinar, elegir y colaborar según su edad.",
+              "Que lo ajuste: no asumen responsabilidades de adultos, sino que tienen oportunidades reales de opinar, ayudar y aprender según su edad."
             ],
-            "correctIndex": 2,
+            "correctIndex": 0,
             "evidencia": "no significa que los lobatos asuman responsabilidades de adultos, sino que tengan oportunidades reales de opinar, decidir y actuar según su edad."
           }
         ]
@@ -700,33 +700,33 @@
         "nextLabel": "Continuar a tu primer paso ✍️",
         "questions": [
           {
-            "text": "Termina el juego libre al aire libre y necesitas reunir a la Manada en el Círculo de Roca. ¿Qué haces?",
+            "text": "Lucía llegó a la Manada desde la Familia de Cachorros, por la Ceremonia de Paso. Samuel llegó de fuera y está terminando su etapa de «Lobezno». Según la lección, ¿cuál de los dos hará su Ceremonia de Investidura?",
             "options": [
-              "Das un toque corto de silbato, y los lobatos forman el Círculo de Roca a tu alrededor.",
-              "Levantas la mano en silencio, y los lobatos forman el Círculo de Roca a tu alrededor.",
-              "Los llamas con la voz, y los lobatos forman el Círculo de Roca a tu alrededor."
+              "Que solo Samuel: a él la Investidura le cierra la etapa de «Lobezno», y Lucía ya entró por la Ceremonia de Paso.",
+              "Que los dos: cada uno hace allí su Promesa, y a Samuel la Investidura además le cierra la etapa de «Lobezno».",
+              "Que solo Lucía: Samuel ya hizo su Promesa al cerrar su etapa de «Lobezno», sin necesitar una ceremonia aparte."
             ],
-            "correctIndex": 2,
-            "evidencia": "la Manada nunca se llama con silbato. El llamado es siempre por voz, reuniendo a los lobatos alrededor de quien convoca."
+            "correctIndex": 1,
+            "evidencia": "Ceremonia de Investidura — es cuando el lobato hace su Promesa y asume su compromiso con símbolos y gestos sencillos. Para el niño que llegó de fuera, además, cierra su etapa de «Lobezno»."
           },
           {
             "text": "Una dirigente prepara la Ceremonia de Progresión: va a nombrar, uno por uno, el reto que cada lobato superó este año en sus Sendas. ¿Qué le dices?",
             "options": [
-              "Que va bien: reconoce el esfuerzo de cada lobato en su propio camino, sin ponerlo frente a otro.",
               "Que no nombre retos: que entregue a todos la misma insignia, para que ninguno se sienta menos.",
-              "Que mejor no los nombre en voz alta, porque hacerlo delante de la Manada ya es compararlos."
+              "Que mejor no los nombre en voz alta, porque hacerlo delante de la Manada ya es compararlos.",
+              "Que va bien: reconoce el esfuerzo de cada lobato en su propio camino, sin ponerlo frente a otro."
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "evidencia": "reconoce el crecimiento y esfuerzo del lobato en sus Sendas, sin comparar con los demás."
           },
           {
             "text": "En un Grupo, los lobatos que cumplen 11 años pasan a la Tropa en la primera reunión del año, con solo un cambio de pañoleta y un aviso a sus familias. Según la lección, ¿qué ceremonia falta?",
             "options": [
-              "Falta la Ceremonia de Progresión, que marca el paso del lobato a la siguiente rama con gratitud e ilusión.",
-              "Falta el Gran Salto, que marca el paso del lobato a la siguiente rama con gratitud e ilusión.",
-              "Falta la Investidura, que marca el paso del lobato a la siguiente rama con gratitud e ilusión."
+              "Falta la Ceremonia de Paso a la Tropa, que marca el paso del lobato a la siguiente rama con gratitud e ilusión.",
+              "Falta la Progresión final, que marca el paso del lobato a la siguiente rama con gratitud e ilusión.",
+              "Falta el Gran Salto, que marca el paso del lobato a la siguiente rama con gratitud e ilusión."
             ],
-            "correctIndex": 1,
+            "correctIndex": 2,
             "evidencia": "Gran Salto: Marca el paso del Lobato a la siguiente rama. Es una ceremonia cargada de significado, que reconoce el camino recorrido en la Manada"
           }
         ]
@@ -787,33 +787,33 @@
         "nextLabel": "Obtener mi certificado 🎓",
         "questions": [
           {
-            "text": "¿Cuál de estos compromisos cumple mejor la plantilla del curso?",
+            "text": "Al terminar el curso, un dirigente pregunta dónde escribe su compromiso y qué pasa con lo que escriba. Según el curso, ¿qué le dices?",
             "options": [
-              "Voy a dejar que una seisena elija el juego de cierre; la señal: sentir que esta vez participaron más.",
-              "Voy a dejar que una seisena elija el juego de cierre; la señal: que un lobato lo proponga en voz alta.",
-              "Voy a dejar que una seisena elija el juego de cierre; la señal: proponerme escucharlos más a todos ellos."
+              "Que lo escriba en el recuadro «Compromiso Personal», junto al certificado: se queda en su navegador.",
+              "Que lo escriba en el recuadro «Compromiso Personal», junto al certificado: le llega a su Jefe de Grupo.",
+              "Que lo escriba en el recuadro «Compromiso Personal», junto al certificado: lo recibe la Región."
             ],
-            "correctIndex": 1,
-            "evidencia": "La señal de que se cumplió será ______ (algo observable, no una intención)."
+            "correctIndex": 0,
+            "evidencia": "Completa esta plantilla en el recuadro «Compromiso Personal» que aparece junto a tu certificado —ese se queda en tu navegador—"
           },
           {
             "text": "Un compañero escribe su compromiso: «En mi próxima reunión de Manada voy a dejar que los lobatos decidan todo». Según el curso, ¿qué le sugieres?",
             "options": [
-              "Que lo deje así: dejarles todo a ellos es justo lo que pide ser facilitador y no jefe.",
-              "Que lo deje igual y le sume una señal: que los lobatos salgan más contentos que antes.",
-              "Que elija una cosa que hoy decide él, como el juego de cierre, y se la pase a los lobatos."
+              "Que lo achique a las decisiones de la próxima reunión, y se las pase todas al Consejo de Roca de la Manada.",
+              "Que lo achique a una sola decisión que hoy toma él, como el juego de cierre, y se la pase a un lobato.",
+              "Que lo achique a las decisiones de una sola seisena, y se las pase a los lobatos de esa seisena."
             ],
-            "correctIndex": 2,
+            "correctIndex": 1,
             "evidencia": "No prometas reorganizar toda la Manada. Promete una sola decisión que hoy tomas tú y que la próxima semana la tome —o la proponga— un lobato."
           },
           {
             "text": "Un papá le dice al nuevo Viejo Lobo: «Usted es el que manda aquí, así que decida usted qué hacen hoy». Según el cierre del curso, ¿qué le responde?",
             "options": [
-              "Que él les ofrece el territorio, el símbolo, la confianza y los límites, y el rumbo lo marcan ellos.",
-              "Que él les ofrece el territorio, el símbolo, la confianza y el rumbo, y los límites los ponen ellos.",
-              "Que él les ofrece el territorio, el rumbo, la confianza y los límites, y el símbolo lo eligen ellos."
+              "Que él les ofrece el territorio, el desafío, el ejemplo y unos límites claros, y el rumbo lo marcan ellos.",
+              "Que él les ofrece el territorio, el desafío, la confianza y unos límites claros, y el rumbo lo marcan ellos.",
+              "Que él les ofrece el territorio, el símbolo, la confianza y unos límites claros, y el rumbo lo marcan ellos."
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "evidencia": "Le ofreces el territorio, el símbolo, la confianza y unos límites claros — y el rumbo lo marcan ellos."
           }
         ]

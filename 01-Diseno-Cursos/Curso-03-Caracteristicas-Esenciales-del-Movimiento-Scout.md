@@ -1,5 +1,7 @@
 # Diseño del Curso 4 — 🌟 Características Esenciales del Movimiento Scout
 
+> **Quizzes reescritos el 13/12/2026 (ADR-162, regla ciega con Haiku; contentVersion 2026-12-13).** Las preguntas de este diseño pueden no coincidir con las publicadas: **vale el JSON** (`05-Generador-Cursos/borradores/`, ADR-073). Registro: `docs/mediciones/2026-12-13-reescritura-haiku/` en la raíz.
+
 **Línea:** Programa de Jóvenes · **Nivel:** 1 (Fundamentación) · **Posición:** Curso 4 de 7 del Nivel 1.
 
 > Identidad doctrinal del Movimiento. Tras el "porqué" (Curso 2 — B-P 1922) y antes del "cómo" (Curso 5 — Método Scout), este curso entrega el "qué": qué es exactamente el Movimiento Scout, cuál es su Propósito, cuáles sus Principios y qué seis rasgos lo distinguen de cualquier otra propuesta educativa.

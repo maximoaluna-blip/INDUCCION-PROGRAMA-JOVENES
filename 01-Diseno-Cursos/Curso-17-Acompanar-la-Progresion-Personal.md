@@ -1,5 +1,7 @@
 # Diseño del Curso 17 — 👣 Acompañar la Progresión Personal
 
+> **Quizzes reescritos el 13/12/2026 (ADR-162, regla ciega con Haiku; contentVersion 2026-12-13).** Las preguntas de este diseño pueden no coincidir con las publicadas: **vale el JSON** (`05-Generador-Cursos/borradores/`, ADR-073). Registro: `docs/mediciones/2026-12-13-reescritura-haiku/` en la raíz.
+
 > **Línea:** Programa de Jóvenes · **Nivel 3** · Curso **17** de 25
 > **`courseId`:** `acompanamiento-progresion-personal`
 > **Diseño pedagógico:** Claude Code, con **autonomía de punta a punta otorgada por el dueño el 27-sep-2026** hasta cerrar el Nivel 3 (incluye la excepción del §1.4 de `CREAR-CURSO.md`).

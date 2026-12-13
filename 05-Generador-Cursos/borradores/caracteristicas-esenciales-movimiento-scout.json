@@ -3,7 +3,7 @@
   "title": "Características Esenciales del Movimiento Scout",
   "subtitle": "El \"qué\" del Movimiento según la OMMS (Kuala Lumpur, 2019)",
   "description": "El Curso 4 de la Línea Programa de Jóvenes entrega la identidad doctrinal del Movimiento: su Propósito, sus 3 Principios y los 6 elementos que lo distinguen de cualquier otra propuesta para jóvenes. Al final vas a poder explicarle a alguien externo qué es el Movimiento Scout en menos de un minuto, sin recurrir a uniformes ni a campamentos.",
-  "contentVersion": "2026-11-22",
+  "contentVersion": "2026-12-13",
   "icon": "🌟",
   "duration": "35 minutos",
   "level": 1,
@@ -255,14 +255,14 @@
         "nextLabel": "Continuar a los 6 elementos 🌟",
         "questions": [
           {
-            "text": "En un campamento con jóvenes de varias creencias, un dirigente propone suprimir el momento espiritual de la noche. Otro le responde con lo que la lección dice del Deber con Dios. ¿Qué le dice?",
+            "text": "Al cierre de cada reunión, el dirigente abre con la tropa un espacio de reflexión. Según cómo la lección aterriza los 3 Principios en la práctica, ¿cuál cuida ese gesto?",
             "options": [
-              "Que no impone una religión, pero deja lo espiritual a la familia y el programa cuida los otros ámbitos.",
-              "Que no impone una religión, pero reconoce lo espiritual como parte del desarrollo integral del joven.",
-              "Que no impone una religión, pero lo espiritual lo trabaja cada grupo según la fe de quienes lo forman."
+              "El deber con uno mismo: la lección pone ese gesto entre los que aterrizan ese Principio.",
+              "El deber con Dios: la lección pone ese gesto entre los que aterrizan ese Principio.",
+              "El deber con los otros: la lección pone ese gesto entre los que aterrizan ese Principio."
             ],
             "correctIndex": 1,
-            "evidencia": "El Movimiento no impone una religión específica; reconoce que la dimensión espiritual es parte del desarrollo integral, y respeta la fe (o búsqueda) de cada quien."
+            "evidencia": "Deber con Dios — en la unidad, abrir y cerrar espacios de reflexión, respetar las creencias del protagonista y de la familia, ofrecer momentos de silencio en campamento."
           },
           {
             "text": "La patrulla decide cuidar un bosque en la montaña, lejos de cualquier barrio y donde no vive nadie. Según cómo la OMMS 2019 define los 3 Principios, ¿cuál trabaja principalmente ese proyecto?",
@@ -382,23 +382,23 @@
         "nextLabel": "Continuar a la alianza joven-adulto 👥",
         "questions": [
           {
-            "text": "La empresa que donó las carpas pide, como agradecimiento, que la tropa desfile con camisetas de su marca y reparta volantes de su producto. El dirigente agradece y dice que no. ¿En cuál de los 6 elementos se apoya, según la lección?",
+            "text": "El grupo quiere crecer. Un papá publicista propone pagar una campaña en redes hecha por una agencia; el dirigente prefiere que cada joven invite a un amigo a la próxima actividad. ¿En cuál de los 6 elementos se apoya el dirigente, según la lección?",
             "options": [
-              "En «independiente»: puede recibir apoyo de las empresas, pero ninguna dirige lo que hace la tropa.",
-              "En «no político»: puede dialogar con las empresas, pero no toma partido por ninguna de ellas.",
-              "En «voluntario»: puede aceptar las donaciones, pero no obliga a ningún joven a desfilar por ellas."
-            ],
-            "correctIndex": 0,
-            "evidencia": "De gobiernos, de iglesias, de empresas. Puede dialogar con todos, recibir apoyo de todos, pero ninguno lo dirige."
-          },
-          {
-            "text": "Un grupo del barrio organiza un campamento de estilo militar: uniformes, formación y disciplina, con órdenes de los adultos para todo. Sus dirigentes dicen que es «como los scouts». Según la lección, ¿cuál de los 6 elementos rompe?",
-            "options": [
-              "Rompe «voluntario», porque ahí los jóvenes obedecen las órdenes y no deciden nada.",
-              "Rompe «para jóvenes», porque ahí los jóvenes obedecen las órdenes y no deciden nada.",
-              "Rompe «no político», porque ahí los jóvenes obedecen las órdenes y no deciden nada."
+              "En «abierto a todos»: es el elemento que la lección liga a la forma en que el grupo crece.",
+              "En «un Movimiento»: es el elemento que la lección liga a la forma en que el grupo crece.",
+              "En «voluntario»: es el elemento que la lección liga a la forma en que el grupo crece."
             ],
             "correctIndex": 1,
+            "evidencia": "Un movimiento es un conjunto de personas con una misma causa y método, no una empresa ni una agencia. Crece por contagio, no por mercadeo."
+          },
+          {
+            "text": "Un grupo del barrio organiza un campamento de estilo militar: uniformes, formación en filas y disciplina estricta. Sus dirigentes dicen que es «como los scouts». Según la lección, ¿cuál de los 6 elementos rompe?",
+            "options": [
+              "Rompe «para jóvenes», porque así lo dice la lección al hablar de ese tipo de campamento.",
+              "Rompe «voluntario», porque así lo dice la lección al hablar de ese tipo de campamento.",
+              "Rompe «un Movimiento», porque así lo dice la lección al hablar de ese tipo de campamento."
+            ],
+            "correctIndex": 0,
             "evidencia": "Un campamento militar con uniformes y disciplina no es scout (rompe para jóvenes: el Movimiento es de jóvenes, apoyado por adultos, y ahí se obedece, no se decide)."
           },
           {
@@ -499,34 +499,34 @@
         "nextLabel": "Continuar a tu frase 🖊️",
         "questions": [
           {
-            "text": "La tropa va a elegir el lugar de su próximo campamento y el dirigente quiere darle apoyo informativo, tal como la lección lo define. ¿Qué hace?",
+            "text": "La patrulla va a hacer un proyecto de servicio y, antes de escogerlo, el dirigente les propone averiguar qué necesita de verdad el barrio. Según cómo la lección define los 4 tipos de apoyo, ¿cuál les está dando?",
             "options": [
-              "Les cuenta cuánto dura cada viaje y qué permisos hacen falta, y el lugar lo eligen ellos.",
-              "Les propone averiguar qué lugar les sirve más, como un desafío para cada patrulla.",
-              "Les ayuda a mirar cómo eligieron el último lugar y qué harían distinto esta vez."
+              "El apoyo informativo, que es el que la lección pone en ese mismo ejemplo del proyecto.",
+              "El apoyo evaluativo, que es el que la lección pone en ese mismo ejemplo del proyecto.",
+              "El apoyo educativo, que es el que la lección pone en ese mismo ejemplo del proyecto."
             ],
-            "correctIndex": 0,
-            "evidencia": "Dar la información que el joven necesita para decidir, sin decidir por él. En el proyecto: les cuentas qué materiales y permisos hacen falta; el proyecto lo eligen ellos."
+            "correctIndex": 2,
+            "evidencia": "Facilitar oportunidades de aprendizaje y sugerir desafíos. En el proyecto de servicio de la patrulla: les propones averiguar qué necesita de verdad el barrio."
           },
           {
-            "text": "Un papá que llegó hace dos semanas se ofrece como dirigente de la tropa, y el grupo quiere nombrarlo aplicando Primum non nocere. Además de mirar su madurez y de que se forme, ¿qué pide la OMMS, según la lección?",
+            "text": "Un papá que llegó hace dos semanas se ofrece como dirigente de la tropa. El grupo ya miró su madurez, lo inscribió en su formación y le asignó quien lo acompañe y lo evalúe. Según Primum non nocere, ¿qué le falta pedir?",
             "options": [
-              "Que su nombramiento tenga fecha de vencimiento, y que alguien lo acompañe y lo evalúe mientras sirve.",
-              "Que su nombramiento sea indefinido si sirve bien, y que alguien lo acompañe y lo evalúe mientras sirve.",
-              "Que su nombramiento tenga fecha de vencimiento, y que el Consejo de Grupo lo evalúe al cerrar ese plazo."
-            ],
-            "correctIndex": 0,
-            "evidencia": "que su nombramiento tenga fecha de vencimiento y que alguien lo acompañe y lo evalúe mientras sirve"
-          },
-          {
-            "text": "El grupo prepara un volante para las familias y quiere una frase que diga lo mismo que la frase eje de la OMMS que trae la lección. ¿Cuál elige?",
-            "options": [
-              "Somos un movimiento juvenil, de los jóvenes y para ellos, apoyado por los adultos.",
-              "Somos un Movimiento de jóvenes y para los jóvenes, apoyado por los adultos.",
-              "Somos un Movimiento de jóvenes y para los jóvenes, gestionado por los adultos."
+              "Que su nombramiento lo aprueben las familias de la tropa, en una reunión de padres.",
+              "Que su nombramiento tenga una fecha de vencimiento, fijada desde el día que empieza.",
+              "Que su nombramiento lo apruebe la tropa en asamblea, después de conocerlo un tiempo."
             ],
             "correctIndex": 1,
-            "evidencia": "Es un Movimiento de jóvenes y para los jóvenes, apoyado por adultos; no es un movimiento juvenil, gestionado en nombre de los jóvenes por adultos."
+            "evidencia": "que se forme, que su nombramiento tenga fecha de vencimiento y que alguien lo acompañe y lo evalúe mientras sirve"
+          },
+          {
+            "text": "Un dirigente escribe en la cartelera de la unidad cómo describe la OMMS el papel del adulto, con los cuatro verbos que trae la lección. ¿Qué escribe?",
+            "options": [
+              "Que el adulto está ahí para apoyar, guiar, orientar y facilitar.",
+              "Que el adulto está ahí para apoyar, guiar, acompañar y facilitar.",
+              "Que el adulto está ahí para apoyar, orientar, acompañar y facilitar."
+            ],
+            "correctIndex": 0,
+            "evidencia": "La OMMS lo dice así: el adulto está ahí para apoyar, guiar, orientar y facilitar (p. 19). Fíjate en el verbo que no aparece: mandar."
           }
         ]
       }
@@ -606,7 +606,7 @@
           {
             "text": "Un grupo colabora con el colegio en una jornada de salud: los jóvenes reparten volantes que diseñaron y decidieron los adultos. Al pasarla por el test de pertenencia, falla solo en «joven sujeto activo». Según la lección, ¿qué le aconsejas al grupo?",
             "options": [
-              "Que la haga igual y la cuente como otra actividad: con un «no» en alguno de los 4, ya no es escultismo.",
+              "Que la haga igual, pero no la cuente como scout: con un «no» en alguno de los 4, no es escultismo.",
               "Que la haga igual y la cuente como scout: con un «no» en solo uno de los 4, todavía es escultismo.",
               "Que la haga igual y la cuente como scout: el «no» de ese criterio lo corrige el Método del Curso 5."
             ],

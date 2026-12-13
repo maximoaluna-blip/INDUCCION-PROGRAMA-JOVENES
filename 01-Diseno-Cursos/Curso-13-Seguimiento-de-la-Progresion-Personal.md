@@ -1,5 +1,7 @@
 # Diseño del Curso 13 — 🛠️ Seguimiento de la Progresión Personal
 
+> **Quizzes reescritos el 13/12/2026 (ADR-162, regla ciega con Haiku; contentVersion 2026-12-13).** Las preguntas de este diseño pueden no coincidir con las publicadas: **vale el JSON** (`05-Generador-Cursos/borradores/`, ADR-073). Registro: `docs/mediciones/2026-12-13-reescritura-haiku/` en la raíz.
+
 > **Línea:** Programa de Jóvenes · **Nivel 2** · Curso **13** de 25
 > **`courseId`:** `seguimiento-progresion-personal`
 > **Diseño pedagógico:** Claude Code, por decisión explícita del dueño en la sesión del **17-sep-2026** (excepción del §1.4 de `CREAR-CURSO.md`; mismo precedente que los Cursos 8 a 12).

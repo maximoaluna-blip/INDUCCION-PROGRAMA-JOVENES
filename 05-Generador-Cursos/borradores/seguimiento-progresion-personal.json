@@ -3,7 +3,7 @@
   "title": "Seguimiento de la Progresión Personal",
   "subtitle": "Formación de Adultos Voluntarios — Asociación Scouts de Colombia",
   "description": "El primero de los tres cursos operativos, y el que sirve a las cinco ramas a la vez. Cómo mirar con intención, registrar lo justo y acordar un paso siguiente, sin que el seguimiento se convierta en papeleo. Los instrumentos oficiales llegan al final, y a propósito.",
-  "contentVersion": "2026-12-08",
+  "contentVersion": "2026-12-13",
   "icon": "🛠️",
   "duration": "65 minutos",
   "level": 2,
@@ -211,24 +211,24 @@
         "nextLabel": "Continuar al banco de técnicas 🧰",
         "questions": [
           {
-            "text": "Un dirigente de Manada se propone observar en una lobata, este ciclo, que «tome decisiones plenamente autónomas en su seisena». ¿Qué le señalas, según la lección?",
+            "text": "Una jefa de Comunidad pregunta dónde mirar el avance de sus nómadas, ya que «la edad cambia la forma, no el sentido». ¿Qué le respondes, según la lección?",
             "options": [
-              "Que cae en escribir un rasgo general de la persona, uno de los tres errores que nombra la lección.",
-              "Que cae en poner una meta demasiado grande para la edad, uno de los tres errores que nombra la lección.",
-              "Que cae en mezclar demasiadas cosas en una frase, uno de los tres errores que nombra la lección."
-            ],
-            "correctIndex": 1,
-            "evidencia": "«Gestiona sus emociones siempre», «toma decisiones plenamente autónomas». El paso siguiente casi siempre es más pequeño y más realista que eso."
-          },
-          {
-            "text": "Una jefa de Comunidad quiere hacer seguimiento a la competencia de convivencia este ciclo y pregunta cuánto mirar para ver progreso real. ¿Qué le respondes?",
-            "options": [
-              "Que mire dos o tres conductas de convivencia y haga dos o tres observaciones en el ciclo.",
-              "Que mire tres o cuatro conductas de convivencia y haga dos o tres observaciones en el ciclo.",
-              "Que mire tres o cuatro conductas de convivencia y haga tres o cuatro observaciones en el ciclo."
+              "Que en su rama se ve el salto a proyectos: deliberación, criterio y constancia.",
+              "Que en su rama el indicador más potente es la transferencia a su vida diaria.",
+              "Que en su rama aparece el «me doy cuenta» y el «lo intento otra vez»."
             ],
             "correctIndex": 0,
-            "evidencia": "El Modelo recomienda elegir dos o tres conductas observables por competencia, y la fuente de este curso pide dos o tres observaciones por ciclo de programa para ver progreso real."
+            "evidencia": "Se ve el salto a proyectos: deliberación, criterio, constancia."
+          },
+          {
+            "text": "Una jefa de Comunidad ya eligió dos conductas de convivencia para seguir en sus nómadas y pregunta cuántas observaciones necesita para ver progreso real. ¿Qué le respondes?",
+            "options": [
+              "Que haga dos o tres observaciones por mes, y con eso verá progreso real.",
+              "Que haga dos o tres observaciones por ciclo de programa, y verá progreso real.",
+              "Que haga dos o tres observaciones por salida o campamento, y verá progreso real."
+            ],
+            "correctIndex": 1,
+            "evidencia": "la fuente de este curso pide dos o tres observaciones por ciclo de programa para ver progreso real."
           },
           {
             "text": "Marcela le explica a un dirigente nuevo cómo convertir «Juan es responsable» en una conducta observable. Según la fuente, ¿qué tres piezas suele tener esa frase?",
@@ -360,33 +360,33 @@
         "nextLabel": "Continuar al kit de tu rama 🎒",
         "questions": [
           {
-            "text": "Un jefe de Tropa abre el banco de técnicas y quiere aplicarlas todas en el próximo campamento. ¿Qué le dices sobre cómo elegir?",
+            "text": "Una jefa de Manada quiere probar la tabla de acciones positivas y la busca en el banco de técnicas, que está agrupado por propósito. ¿Dónde la encuentra?",
             "options": [
-              "Que no las use todas: elija una o dos, buscándolas por el tipo de actividad que prepara.",
-              "Que no las use todas: elija una o dos, buscándolas por el propósito que persigue con ellas.",
-              "Que no las use todas: elija una o dos, buscándolas por la competencia que quiere mirar."
-            ],
-            "correctIndex": 1,
-            "evidencia": "Están agrupadas por propósito, que es como se eligen."
-          },
-          {
-            "text": "Para el juego de pistas, Marcela mirará cómo se reparten los roles, lo registrará con un anecdótico y con una lista de cotejo, y cerrará preguntando «¿qué ajustamos para la próxima?». ¿Qué le cambia la receta?",
-            "options": [
-              "Nada en la conducta ni en el cierre; sí en las técnicas: la receta pide una sola.",
-              "Nada en las técnicas ni en el cierre; sí en la conducta: la receta pide dos o tres.",
-              "Nada en la conducta ni en las técnicas; sí en el cierre: la receta pide dos preguntas."
-            ],
-            "correctIndex": 0,
-            "evidencia": "Elige una técnica para recoger evidencia. Una sola."
-          },
-          {
-            "text": "Un jefe de Comunidad, con muy poco tiempo este trimestre, solo puede sostener una práctica de seguimiento. ¿Cuál es la que, según la fuente, ya sería seguimiento de verdad?",
-            "options": [
-              "Solo llevar un registro anecdótico cada quince días de los hechos más significativos, con constancia.",
-              "Solo hacer una coevaluación guiada por tres preguntas al cierre de cada ciclo de programa, con constancia.",
-              "Solo recordar el acuerdo en la reunión siguiente, ver si se sostuvo y ajustarlo con ellos, con constancia."
+              "En el grupo de hábitos y progreso, junto al calendario con stickers.",
+              "En el grupo de autoevaluación y coevaluación, junto al semáforo o caritas.",
+              "En el grupo de acuerdos y vida de unidad, junto al acta simple de acuerdos."
             ],
             "correctIndex": 2,
+            "evidencia": "Acta simple de acuerdos, tabla de acciones positivas. → Qué se decidió, quién lo asume y cuándo se revisa."
+          },
+          {
+            "text": "Un dirigente nuevo dice que el banco de técnicas del Capítulo 4 es «una lista larga que hay que aprender entera». ¿Qué le corriges, según la lección?",
+            "options": [
+              "Que la fuente no da un número de técnicas: las agrupa en ocho propósitos, y por ahí se eligen.",
+              "Que la fuente no da un número de técnicas: las agrupa en seis propósitos, y por ahí se eligen.",
+              "Que la fuente no da un número de técnicas: las agrupa en cinco propósitos, y por ahí se eligen."
+            ],
+            "correctIndex": 0,
+            "evidencia": "Ocho propósitos, con un ejemplo vivo cada uno"
+          },
+          {
+            "text": "Un jefe de Comunidad, con muy poco tiempo este trimestre, solo puede sostener una práctica del banco. ¿Cuál dice la fuente que, hecha con constancia, ya sería seguimiento de verdad?",
+            "options": [
+              "Escribir una nota breve de dos líneas al terminar cada reunión, sin sumar nada más.",
+              "Recordar el acuerdo en la reunión siguiente, ver si se sostuvo y ajustar, sin sumar nada más.",
+              "Hacer una mini-entrevista de dos preguntas al cierre de cada reunión, sin sumar nada más."
+            ],
+            "correctIndex": 1,
             "evidencia": "Recordar el acuerdo en la reunión siguiente, ver si se sostuvo y ajustar. Dice la fuente que si una unidad hiciera solo eso con constancia, ya estaría haciendo seguimiento de verdad."
           }
         ]
@@ -501,14 +501,14 @@
             "evidencia": "La fuente tiene una recomendación transversal para unidades que están arrancando o equipos de dirigentes desbordados. Durante un mes, solo esto:"
           },
           {
-            "text": "Un guía de patrulla propone anotar los acuerdos y los roles de cada reunión en el Libro de Oro de la patrulla. ¿Qué le respondes?",
+            "text": "Una jefa de Comunidad quiere sumar a su kit una herramienta de retroalimentación. ¿Cuál es la que trae el kit mínimo de su rama, según la lección?",
             "options": [
-              "Que no: el Libro de Oro, que cuida el guía de patrulla, es un símbolo; los acuerdos van en la bitácora.",
-              "Que no: el Libro de Oro, que cuida el jefe de Tropa, es un símbolo; los acuerdos van en la bitácora.",
-              "Que no: el Libro de Oro, que cuida el Guardián de Leyenda, es un símbolo; los acuerdos van en la bitácora."
+              "La retroalimentación 360°, en los momentos clave del proyecto.",
+              "La coevaluación 2+1, al terminar los roles o los retos.",
+              "La devolución del destinatario, cuando hay un «afuera» real."
             ],
             "correctIndex": 2,
-            "evidencia": "En Tropa, por tradición, cada patrulla lleva el suyo y lo cuida el Guardián de Leyenda"
+            "evidencia": "Bitácora personal de dos o tres preguntas fijas · rúbrica ligera de tres criterios · una o dos señales de avance · devolución del destinatario cuando hay un «afuera» real."
           }
         ]
       }
@@ -659,24 +659,24 @@
             "evidencia": "Autocuidado, actividad física, organización. → Registro de hábitos de siete a catorce días + una señal simple de avance + conversación breve."
           },
           {
-            "text": "Un dirigente hace todo su seguimiento el último domingo del mes, y cada vez le cuesta saber qué escribir. ¿Qué momento le falta, según la lección?",
+            "text": "Una jefa de Comunidad arma la carpeta de evidencias de un proyecto de sus nómadas y pregunta cuál es el techo. ¿Qué le dices, según la lección?",
             "options": [
-              "Le falta el antes, que es el momento más barato y el que más rinde: decidir qué mirar.",
-              "Le falta el durante, que es el momento más barato y el que más rinde: anotar en el acto.",
-              "Le falta el después, que es el momento más barato y el que más rinde: cerrar preguntando."
+              "Seis u ocho evidencias por proyecto, como techo y no como meta.",
+              "Tres o cuatro evidencias por proyecto, como techo y no como meta.",
+              "Cinco o seis evidencias por proyecto, como techo y no como meta."
             ],
             "correctIndex": 0,
-            "evidencia": "Es el momento más barato y el que más rinde."
+            "evidencia": "Por ciclo: tres o cuatro en Cachorros y Lobatos (foto y frase); cinco o seis en Scouts; seis u ocho por proyecto en Nómadas Scout."
           },
           {
-            "text": "En el campamento, un dirigente de Tropa tiene en foco cómo asumen los roles. A media tarde, dos scouts discuten por la carpa y lo resuelven solos. ¿Con qué lo registra?",
+            "text": "Una patrulla va a aprender a cocinar en el campamento. Según la técnica que la lección propone para ese tipo de experiencia, ¿qué combinación usa su dirigente?",
             "options": [
-              "Con una rúbrica ligera de tres criterios sobre el acuerdo, aunque su foco del día fueran los roles.",
-              "Con una rúbrica por rol para los dos scouts, aunque su foco del día fueran los roles.",
-              "Con un registro breve de conflicto–resolución, aunque su foco del día fueran los roles."
+              "Lista de cotejo breve, evidencia visual y coevaluación 2+1 al cierre.",
+              "Lista de cotejo breve, evidencia visual y reflexión breve de transferencia.",
+              "Lista de cotejo breve, evidencia visual y revisión en la reunión siguiente."
             ],
             "correctIndex": 2,
-            "evidencia": "En convivencia, un registro breve de conflicto–resolución ayuda a sostener los acuerdos."
+            "evidencia": "Campismo, cocina, técnica. → Lista de cotejo breve + evidencia visual + revisión en la reunión siguiente."
           }
         ]
       }
@@ -795,34 +795,34 @@
         "nextLabel": "Continuar a lo que pasa afuera 🚪",
         "questions": [
           {
-            "text": "Un rover sostiene con rigor su rol en un proyecto y ya lo aplica con criterio propio. ¿Hacia dónde mira la devolución que le das?",
+            "text": "Una nómada está en el nivel Aplico de su competencia de organización, y vas a darle una devolución. Según la lección, ¿hacia dónde mira esa devolución?",
             "options": [
-              "La devolución mira la consistencia: «¿Qué te ayudaría a sostenerlo en el tiempo?»",
-              "La devolución mira la transferencia: «¿Dónde más podrías usarlo fuera de la Unidad?»",
-              "La devolución mira el intento: «Para la próxima, probemos con este paso primero.»"
-            ],
-            "correctIndex": 1,
-            "evidencia": "La devolución mira transferencia e impacto. «Lo estás aplicando con criterio. ¿Dónde más podrías usarlo fuera de la Unidad?»"
-          },
-          {
-            "text": "Marcela quiere reescribir «Juan, siempre te desconectas cuando algo no sale» con la estructura Vi – Logró – Próximo paso. ¿Qué versión la sigue completa?",
-            "options": [
-              "Vi que el sábado te saliste del juego cuando falló el nudo. La patrulla quedó sin cronometrista. La próxima, pide una pausa corta.",
-              "Vi que el sábado te saliste del juego cuando falló el nudo. Sé que te frustra mucho perder. La próxima, pide una pausa corta.",
-              "Vi que el sábado te saliste del juego cuando falló el nudo. La patrulla quedó sin cronometrista. Aquí cuidamos que nadie quede atrás."
+              "Hacia la consistencia y los ajustes: «¿Qué te ayudaría a sostenerlo?»",
+              "Hacia la transferencia y el impacto: «¿Dónde más podrías usarlo?»",
+              "Hacia el intento y una pista concreta: «Probemos este paso primero.»"
             ],
             "correctIndex": 0,
+            "evidencia": "La devolución se centra en consistencia y ajustes. «Lo estás haciendo cada vez con más claridad. ¿Qué te ayudaría a sostenerlo?»"
+          },
+          {
+            "text": "Marcela prepara su devolución a Juan con la estructura Vi – Logró – Próximo paso. Ya tiene el «Vi». Según la lección, ¿qué pone en el «Logró»?",
+            "options": [
+              "El avance que Juan alcanzó: en el equipo, en la seguridad o en el resultado.",
+              "La fortaleza que Juan mostró: en el equipo, en la seguridad o en el resultado.",
+              "El efecto de lo que Juan hizo: en el equipo, en la seguridad o en el resultado."
+            ],
+            "correctIndex": 2,
             "evidencia": "Logró — el efecto: en el equipo, en la seguridad, en el resultado, en la convivencia."
           },
           {
-            "text": "Tras una salida, dos nómadas dejaron mojado el material. La jefa les dice: «Dejaron el material mojado. Eso daña lo que es de todos. Lo que esperamos ahora es que lo sequen y lo guarden». ¿Qué parte de la fórmula le faltó?",
+            "text": "Un jefe de Manada prepara una devolución para un lobato. Según lo que la lección dice para su rama, ¿cómo la arma?",
             "options": [
-              "Le faltó el impacto: decir a quién afecta, como «eso deja sin carpas a la otra patrulla».",
-              "Le faltó la reparación: decir cómo se repara, como «una disculpa clara a su equipo».",
-              "Le faltó el marco: decir qué se cuida aquí, como «en esta Comunidad cuidamos el material»."
+              "Breve y con una emoción simple, tal como la lección lo propone para su rama.",
+              "Con reconocimiento más una propuesta sencilla, como la lección propone para su rama.",
+              "Hablando de rol, equipo y consecuencia, como la lección propone para su rama."
             ],
-            "correctIndex": 2,
-            "evidencia": "Escuché burlas cuando alguien se equivocó. Eso baja la confianza y rompe el equipo. En la patrulla cuidamos el respeto."
+            "correctIndex": 1,
+            "evidencia": "En Cachorros es breve y con emoción simple; en Lobatos, reconocimiento más una propuesta sencilla; en Scouts se habla de rol, equipo y consecuencia"
           }
         ]
       }
@@ -943,34 +943,34 @@
         "nextLabel": "Continuar a lo que no se registra 🔐",
         "questions": [
           {
-            "text": "Una nómada empieza a contarte algo de su casa. Tú le dices: «Si quieres compartir, cuéntame, sin entrar en detalles que no quieras». ¿Cuál de los tres cuidados te faltó?",
+            "text": "Le preguntas a una scout si hubo alguna situación afuera que le exigió decidir, aguantar, pedir ayuda o resolver, y te cuenta cómo resolvió un problema en el colegio. Según la lección, ¿qué haces en esa puerta?",
             "options": [
-              "Te faltó ofrecer elección, como «si te nace contarlo, aquí estoy para oírte».",
-              "Te faltó delimitar el propósito, como «para ver qué aprendizaje te deja».",
-              "Te faltó cuidar la privacidad, como «solo lo que tú quieras que se sepa»."
+              "Preguntas qué ingrediente hizo la diferencia, como «¿cómo lo sostienes?».",
+              "Das una pista concreta para la próxima, como «probemos este paso primero».",
+              "Nombras lo que ves en lo que te cuenta, como «ahí se ve autocuidado»."
             ],
-            "correctIndex": 1,
-            "evidencia": "Delimita el propósito — «para ver qué aprendizaje te deja», «para pensar un próximo paso»."
+            "correctIndex": 2,
+            "evidencia": "El foco es el proceso, no el contexto íntimo. Nombra lo que ves: «ahí se ve autocuidado», «ahí se ve convivencia»."
           },
           {
             "text": "Una lobata cuenta que en el colegio defendió a una compañera, se quedó sin recreo y lo volvería a hacer. Ahí se ve convivencia, autocuidado, criterio y comunicación. ¿Qué haces?",
             "options": [
               "Eliges una competencia principal, a lo sumo dos si hace falta, y luego una conducta observable como foco.",
-              "Eliges dos competencias principales, a lo sumo tres si hace falta, y luego una conducta observable como foco.",
+              "Eliges una sola competencia, nunca dos aunque parezca hacer falta, y luego una conducta observable como foco.",
               "Eliges una competencia principal, a lo sumo tres si hace falta, y luego una conducta observable como foco."
             ],
             "correctIndex": 0,
             "evidencia": "Una principal; a lo sumo dos, y solo si de verdad hace falta. Después eliges una conducta observable como foco."
           },
           {
-            "text": "Un rover cuenta que perdió una entrevista de trabajo por llegar tarde. Ya dijo qué pasó y qué sintió. ¿Qué paso del ciclo sigue ahora?",
+            "text": "Un rover cuenta que perdió una entrevista de trabajo por llegar tarde. Ya dijo qué pasó, qué sintió y qué idea se lleva: «cuando me confío, llego tarde». ¿Qué paso del ciclo sigue ahora?",
             "options": [
-              "Sigue Proyectar, la experimentación activa: que diga dónde lo va a usar la próxima vez.",
-              "Sigue Aplico, el nivel de la progresión: que diga cómo lo va a llevar a su vida diaria.",
-              "Sigue Comprender, la conceptualización: que diga qué idea o criterio se lleva de esto."
+              "Sigue Aplico, la experimentación activa: dónde lo va a usar la próxima vez.",
+              "Sigue Proyectar, la experimentación activa: dónde lo va a usar la próxima vez.",
+              "Sigue Profundizo, la experimentación activa: dónde lo va a usar la próxima vez."
             ],
-            "correctIndex": 2,
-            "evidencia": "Conceptualización (Comprender) — qué idea o criterio se lleva. No tiene que sonar académico"
+            "correctIndex": 1,
+            "evidencia": "Experimentación activa (Proyectar) — dónde lo va a usar la próxima vez."
           }
         ]
       }
@@ -1096,21 +1096,21 @@
             "evidencia": "Se evita lo íntimo o sensible: detalles de salud, situaciones familiares, historias personales delicadas, diagnósticos. El instrumento pedagógico no es el lugar para guardar eso."
           },
           {
-            "text": "En una Tropa, cada dirigente guarda notas de los scouts en su celular y las pasa por el chat. Uno se va del Grupo y deciden ordenar el registro. ¿Qué hacen?",
+            "text": "En una Tropa, cada dirigente guardaba notas de los scouts en su celular. Deciden pasarlas a una carpeta digital restringida al equipo adulto responsable. ¿Qué tres cosas acuerdan y dejan dichas?",
             "options": [
-              "Lo llevan a una carpeta digital con acceso restringido a los dirigentes y las familias, y acuerdan quién registra, quién lee y cuánto se guarda.",
-              "Lo llevan a una carpeta digital con acceso restringido al jefe de Grupo y su Consejo, y acuerdan quién registra, quién lee y cuánto se guarda.",
-              "Lo llevan a una carpeta digital con acceso restringido al equipo adulto responsable, y acuerdan quién registra, quién lee y cuánto se guarda."
+              "Quién registra, quién puede leer y cada cuánto se informa a las familias.",
+              "Quién registra, quién puede leer y quién revisa la carpeta en cada ciclo.",
+              "Quién registra, quién puede leer y cuánto tiempo se conserva lo escrito."
             ],
             "correctIndex": 2,
-            "evidencia": "o una carpeta digital con acceso restringido al equipo adulto responsable"
+            "evidencia": "Después responde las tres preguntas para tu unidad: quién registra, quién puede leer y cuánto tiempo se conserva."
           },
           {
-            "text": "Una jefa de Manada quiere usar fotos de las actividades como evidencia del ciclo. Además de los tres cuidados de toda foto, ¿qué pide la lección para su rama?",
+            "text": "Una jefa de Manada usa fotos de las actividades como evidencia. Además de los tres cuidados de toda foto, la lección le pide un cuidado todavía mayor. ¿Por qué razón?",
             "options": [
-              "Un cuidado todavía mayor: solo fotos de grupo, sin primeros planos de ningún lobato.",
-              "Un cuidado todavía mayor: evidencias simples, sin sobreexposición de los lobatos.",
-              "Un cuidado todavía mayor: solo fotos del producto, sin las caras de los lobatos."
+              "Porque en su rama los lobatos son más pequeños; por eso, evidencias simples, sin sobreexposición.",
+              "Porque en su rama las familias están más presentes; por eso, evidencias simples, sin sobreexposición.",
+              "Porque en su rama se toman más fotos que en otras; por eso, evidencias simples, sin sobreexposición."
             ],
             "correctIndex": 1,
             "evidencia": "En Cachorros y Lobatos, donde las familias están más presentes, el cuidado es todavía mayor: evidencias simples, sin sobreexposición."
@@ -1232,24 +1232,24 @@
         "nextLabel": "Ver mi certificado 🎓",
         "questions": [
           {
-            "text": "Marcela no sabe qué mirar en convivencia en su Tropa ni con qué herramienta hacerlo. ¿Qué instrumento abre primero?",
+            "text": "Marcela va a anotar en el Registro de Acompañamiento lo que vio en un scout de su Tropa. ¿Qué hoja del Registro busca, según la lección?",
             "options": [
-              "El Archivo Base de Oportunidades de Aprendizaje, en su hoja de los Scouts.",
-              "El Registro de Acompañamiento a la Progresión Personal, en su hoja de la Tropa.",
-              "La herramienta web de Registro y Acompañamiento, en el perfil de la Tropa."
+              "La hoja «Tropa»: el Registro rotula por unidad, y el Archivo Base, por rama.",
+              "La hoja «Scouts»: el Registro rotula por rama, y el Archivo Base, por unidad.",
+              "La hoja «Scouts»: el Registro y el Archivo Base rotulan, los dos, por rama."
             ],
             "correctIndex": 0,
-            "evidencia": "Responde «¿qué miro, y con qué?». Una hoja por rama, y dentro las seis áreas con sus competencias educativas."
+            "evidencia": "El Archivo Base rotula por rama (Cachorros, Lobatos, Scouts, Nómadas Scout, Rovers) y el Registro rotula por unidad (Familia, Manada, Tropa, Comunidad, Clan)."
           },
           {
-            "text": "Un jefe de Tropa registra una experiencia de un scout y duda en qué casillas de nivel marcarla, porque «tocó un poco de cada uno». ¿Qué le dices?",
+            "text": "Un jefe de Tropa ve los niveles escritos como «Exploración · Aplicación · Profundización» y cree que se equivocó de archivo. ¿En cuál de los tres instrumentos aparecen así, según la lección?",
             "options": [
-              "Que marque una sola: los tres niveles son el antes, el durante y el después, y la experiencia va en el último.",
-              "Que marque las que tocó: los tres niveles se recorren en orden, y una misma experiencia va en cada uno que toque.",
-              "Que marque una sola: los tres niveles se recorren en orden, y una misma experiencia se registra en uno solo."
+              "En la casilla «Nivel de desempeño» del Registro de Acompañamiento.",
+              "En los rótulos de la herramienta web de Registro y Acompañamiento.",
+              "En las columnas del Archivo Base de Oportunidades de Aprendizaje."
             ],
             "correctIndex": 2,
-            "evidencia": "se recorren en orden a lo largo del camino de una competencia educativa, y una misma experiencia se registra en uno solo"
+            "evidencia": "la forma «en sustantivo» del mismo trío. El Modelo la usa cuando los presenta como los tres niveles de desempeño (p. 46), y es la que verás en las columnas del Archivo Base"
           },
           {
             "text": "Una jefa de Clan llenó el Registro para un rover en ocho minutos, sin poner nada de más. ¿Qué hace después, según la lección?",

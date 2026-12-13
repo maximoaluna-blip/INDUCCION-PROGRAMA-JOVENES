@@ -3,7 +3,7 @@
   "title": "La Educación por el Amor",
   "subtitle": "La apuesta de Baden-Powell en Ginebra, 1922",
   "description": "El segundo curso de la Línea Programa de Jóvenes y la brújula ética del Programa. En ~30 minutos vas a distinguir la educación por el temor de la educación por el amor en escenas de tu unidad, relacionar los 4 objetivos de la instrucción con las 6 áreas de crecimiento y formular tu propio compromiso de práctica.",
-  "contentVersion": "2026-12-08",
+  "contentVersion": "2026-12-13",
   "icon": "💗",
   "duration": "30 minutos",
   "level": 1,
@@ -116,14 +116,14 @@
         "nextLabel": "Continuar a la educación por el temor 😨",
         "questions": [
           {
-            "text": "Una jefa de Tropa presume: «Mi Tropa es la más disciplinada del Grupo: obedecen a la primera y nadie discute una orden». Con lo que la lección dice que B-P fue a decir en Ginebra, ¿qué le recuerdas?",
+            "text": "Una jefa de Tropa presume: «Mi Tropa es la más disciplinada del Grupo: obedecen a la primera y nadie discute una orden». Quieres leerle las palabras exactas de B-P en Ginebra sobre el miedo que trae la lección. ¿Cuáles le lees?",
             "options": [
-              "Que B-P buscaba el amor en lugar del temor: que obedezcan a la primera, pero ya sin miedo al castigo.",
-              "Que B-P buscaba no convertir al joven en un soldado dócil ni en un alumno que solo recibe lo que le dicen.",
-              "Que B-P buscaba la autoeducación voluntaria: que cada scout acepte la orden porque se la explicaron."
+              "«Los adultos se servirán del miedo como un arma para aterrorizar a los niños.»",
+              "«Los maestros se servirán del miedo como un arma para aterrorizar a los alumnos.»",
+              "«Los fuertes se servirán del miedo como un arma para aterrorizar a los débiles.»"
             ],
-            "correctIndex": 1,
-            "evidencia": "De cómo se educa a un joven sin convertirlo en un soldado dócil ni en un alumno que solo recibe lo que le dicen."
+            "correctIndex": 2,
+            "evidencia": "Los fuertes se servirán del miedo como un arma para aterrorizar a los débiles."
           },
           {
             "text": "En una reunión de padres, un papá dice que el escultismo es «un club de campamento con disciplina militar, porque lo fundó un militar». Con lo que viste del informe de 1922, ¿qué le respondes?",
@@ -244,34 +244,34 @@
         "nextLabel": "Continuar a la educación por el amor 💗",
         "questions": [
           {
-            "text": "En la ceremonia de insignias, un jefe de Manada anuncia: «El lobato que más insignias gane este mes será el primero en escoger juego cada sábado». Con lo que dice la lección sobre las insignias, ¿qué le propones?",
+            "text": "En la ceremonia de insignias, un jefe de Manada anuncia: «El lobato que más insignias gane este mes será el primero en escoger juego cada sábado». Con lo que la lección cita del Modelo de Aplicación 2026 sobre el reconocimiento, ¿qué le propones?",
             "options": [
-              "Que entregue cada insignia contando qué avance real reconoce en ese lobato, sin privilegio de juego.",
-              "Que entregue cada insignia contando cuánto se esforzó ese lobato, sin privilegio de juego.",
-              "Que entregue cada insignia con un aplauso de toda la Manada, en lugar del privilegio de escoger juego."
+              "Que entregue cada insignia por un avance real, sin privilegio de juego, y cuide que no se vuelva comparación ni ranking.",
+              "Que entregue cada insignia por un avance real, sin privilegio de juego, y cuide que no se vuelva presión ni etiqueta.",
+              "Que entregue cada insignia por un avance real, sin privilegio de juego, y cuide que no se vuelva rutina ni trámite."
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "evidencia": "El reconocimiento —insignias incluidas— tiene sentido cuando ilumina avances reales, sin volverse presión ni etiqueta"
           },
           {
-            "text": "Para el día de familias, una jefa de Tropa elige solo a los tres scouts que mejor tocan guitarra y les dice: «El sábado nos van a ver todos los papás del Grupo». ¿Qué motor de la educación por el temor está operando?",
+            "text": "Un jefe de Tropa nota que sus scouts solo se mueven por miedo a la sanción o por el premio. Con la crítica de B-P al método antiguo, resumiendo a Edmundo Holmes, ¿qué necesidades del niño le dices que ese método dejaba sin desarrollar?",
             "options": [
-              "La competencia: pone a la Tropa a medirse con las otras unidades para quedar como la mejor.",
-              "La vanidad: educa para que otros queden impresionados, no para que el propio joven crezca.",
-              "La recompensa: tocar ante los papás es el premio externo que reemplaza el sentido de hacerlo."
+              "Las de expansión y manifestación, que el método antiguo cambió por el miedo al castigo y el deseo de recompensa.",
+              "Las de pertenencia y reconocimiento, que el método antiguo cambió por el miedo al castigo y el deseo de recompensa.",
+              "Las de exploración y aventura, que el método antiguo cambió por el miedo al castigo y el deseo de recompensa."
             ],
-            "correctIndex": 1,
-            "evidencia": "Educar para que el otro quede impresionado, no para que el propio joven crezca."
+            "correctIndex": 0,
+            "evidencia": "desarrollaba en el alumno el miedo al castigo, el deseo de recompensa, la vanidad y el espíritu de competencia, en vez de desarrollar las necesidades inherentes al niño, de expansión y manifestación."
           },
           {
-            "text": "En el campamento, la patrulla Halcones deja su rincón impecable los días de revisión, en los que el jefe le anota una falta si su rincón está desordenado, y desordenado los días sin revisión. ¿Qué motor la está moviendo?",
+            "text": "En el campamento, la patrulla Halcones deja su rincón impecable los días de revisión, en los que el jefe le anota una falta, y desordenado los días sin revisión. Con lo que dice la lección de lo que pasa cuando los motores del temor manejan una unidad, ¿cómo lo explicas?",
             "options": [
-              "Es la recompensa: ordena mientras alguien la mira, para ganarse algo que le prometieron.",
-              "Es la competencia: ordena mientras alguien la mira, para no quedar por debajo de las otras.",
-              "Es el castigo: ordena mientras alguien la mira, para que no le vaya mal en la revisión."
+              "Que hacen lo correcto mientras alguien los mira: aprenden a aparentar, no a convencerse.",
+              "Que hacen lo correcto mientras alguien los mira: aprenden a obedecer, no a pensar.",
+              "Que hacen lo correcto mientras alguien los mira: aprenden a sobrevivir, no a crecer."
             ],
             "correctIndex": 2,
-            "evidencia": "“Si no cumples, te va mal.” Físico (palmadas, ejercicios forzados) o simbólico (humillación pública, exclusión)."
+            "evidencia": "Cuando estos 4 motores manejan una unidad, una familia o un aula, los chicos aprenden a hacer lo correcto mientras alguien los mira. Aprenden a sobrevivir, no a crecer."
           }
         ]
       }
@@ -371,24 +371,24 @@
         "nextLabel": "Continuar a los 4 objetivos de la instrucción 🎯",
         "questions": [
           {
-            "text": "Para planear «por el amor», una jefa de Tropa les pregunta a los scouts qué quieren hacer este mes. Todos piden fútbol. Con lo que dice la lección sobre cómo empieza una reunión «por el amor», ¿qué hace?",
+            "text": "Una Tropa prepara un intercambio con scouts de Ecuador y su jefa quiere citar la frase de B-P sobre «una hermandad universal de servicio» que trae la lección. ¿Dónde y cuándo le dice que la pronunció B-P?",
             "options": [
-              "Parte del fútbol y les pregunta qué quieren descubrir o construir con él, como una cancha para la Tropa.",
-              "Parte del fútbol y les pregunta qué quieren aprender o mejorar con él, como una cancha para la Tropa.",
-              "Parte del fútbol y les pregunta qué quieren lograr o demostrar con él, como una cancha para la Tropa."
-            ],
-            "correctIndex": 0,
-            "evidencia": "Una reunión “por el amor” empieza con otra: “¿qué quieren ellos descubrir o construir hoy?”. Una se planifica para que los chicos cumplan."
-          },
-          {
-            "text": "Los scouts de una Tropa cumplen todas las tareas de progresión sin quejarse, y su jefe dice que eso prueba que aprenden. Con lo que la lección dice de la autoeducación voluntaria, ¿qué le preguntarías?",
-            "options": [
-              "Si alguno las cumple porque se lo piden con cariño: el afecto, y no la obligación, produce aprendizaje.",
-              "Si alguno avanza sin que se lo pidan, porque quiere: el deseo, y no la obligación, produce aprendizaje.",
-              "Si alguno las cumple con alegría y sin quejas: el buen ánimo, y no la obligación, produce aprendizaje."
+              "En Ginebra, el 1 de agosto de 1922, en medio de su mismo informe.",
+              "En París, en julio de 1922, pocos días antes de hablar en Ginebra.",
+              "En Londres, en agosto de 1920, durante el primer Jamboree Mundial."
             ],
             "correctIndex": 1,
-            "evidencia": "el joven aprende porque quiere, no porque le obligan. La obligación produce obediencia; el deseo produce aprendizaje."
+            "evidencia": "La fraternidad universal, en la frase que dijo pocos días antes en París"
+          },
+          {
+            "text": "En un taller, un dirigente presenta las cuatro ideas de la educación por el amor como «los 4 pilares que B-P enumeró en Ginebra». Con lo que dice la lección, ¿qué le precisas?",
+            "options": [
+              "Que B-P no hizo una lista con ese nombre: son cuatro ideas sobre las que vuelve su informe.",
+              "Que B-P hizo esa lista, pero en París: son cuatro ideas de su discurso de julio de 1922.",
+              "Que la OMMS hizo esa lista en 2007: son cuatro ideas de su reedición del informe de B-P."
+            ],
+            "correctIndex": 0,
+            "evidencia": "B-P no hizo una lista con ese nombre, pero su informe vuelve una y otra vez sobre cuatro ideas."
           },
           {
             "text": "En una caminata, un lobato pregunta por qué unas hojas son amarillas y otras verdes; su dirigente sabe la respuesta. Con la cita central de B-P en esta lección, ¿qué hace?",
@@ -504,14 +504,14 @@
             "evidencia": "En cada una de las sesiones la instrucción es orientada con vista a cuatro objetivos principales"
           },
           {
-            "text": "Al revisar la progresión, un dirigente de Tropa quiere dejar de juzgar a cada scout solo por cómo se porta en la formación del sábado. Con lo que la lección pide para tu rol, ¿qué le sugieres?",
+            "text": "Una dirigente de la rama Cachorros (Familia) va a registrar la progresión de cada cachorro sin quedarse en un solo aspecto. Con lo que la lección dice de las áreas en esa rama, ¿cómo lo hace?",
             "options": [
-              "Que lo observe en formación, juegos y salidas, y anote cómo se porta con los demás, que es lo que más muestra.",
-              "Que lo observe en formación, juegos y salidas, y anote las áreas en que avanza, dejando para después las más lentas.",
-              "Que lo observe en formación, juegos y salidas, y anote avances en todas las áreas, aunque unas crezcan más despacio."
+              "Anota avances en las cinco dimensiones, con Sociabilidad y Espiritualidad juntas, aunque unas crezcan más despacio.",
+              "Anota avances en las cinco dimensiones, con Afectividad y Sociabilidad juntas, aunque unas crezcan más despacio.",
+              "Anota avances en las cinco dimensiones, con Carácter y Espiritualidad juntas, aunque unas crezcan más despacio."
             ],
-            "correctIndex": 2,
-            "evidencia": "Cuando registras la progresión, anota avances en todas las áreas (en Familia, en las cinco dimensiones), aunque algunas crezcan más despacio."
+            "correctIndex": 1,
+            "evidencia": "En la rama Cachorros (Familia) se trabajan como cinco dimensiones, porque Afectividad y Sociabilidad van juntas en una sola."
           },
           {
             "text": "Una jefa de Tropa organiza una gran jornada de servicio cada diciembre y dice que con eso cubre el objetivo de servir al prójimo. Con lo que la lección dice de ese objetivo, ¿qué le explicas que pedía B-P?",
@@ -601,14 +601,14 @@
             "evidencia": "“¿En qué situación generé competencia donde podía haber generado colaboración?”"
           },
           {
-            "text": "Antes del primer campamento, un subjefe de Tropa quiere enseñar a armar las carpas «para que no se equivoquen». Con la frase de Edmundo Holmes que B-P hizo suya y que cierra el curso, ¿qué le propones?",
+            "text": "Antes del primer campamento, un subjefe de Tropa quiere enseñar a armar las carpas con una charla. Le propones que las armen ellos y le citas la frase «aprender haciendo… y no recibiendo pasivamente las ideas de otros» que cierra el curso. ¿De quién le dices que es?",
             "options": [
-              "Que las armen ellos por patrullas, con él cerca, y después conversen qué aprendieron al hacerlo.",
-              "Que les muestre él cómo se arma una, despacio, y después conversen qué aprendieron al verlo.",
-              "Que les dé una charla corta y amena, con dibujos, y después conversen qué aprendieron al oírla."
+              "Del educador Edmundo Holmes; B-P la hizo suya en su informe de Ginebra.",
+              "Del educador John Dewey; B-P la hizo suya en su informe de Ginebra.",
+              "De la educadora María Montessori; B-P la hizo suya en su informe de Ginebra."
             ],
             "correctIndex": 0,
-            "evidencia": "Aprender haciendo y contribuyendo a la formación del propio yo y no recibiendo pasivamente las ideas de otros; ese es el principio."
+            "evidencia": "recuerda la idea que B-P hizo suya en Ginebra, del educador Edmundo Holmes"
           },
           {
             "text": "Una dirigente terminó su auto-revisión y quiere dejar escrito su compromiso pedagógico de la semana. Según la lección, ¿dónde lo escribe y quién lo ve?",
